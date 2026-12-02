@@ -1,0 +1,10 @@
+Method,Target score,Target review rank,Inside five slots
+Single raw difference,0.34015596,3,True
+Single normalized difference,0.44520104,4,True
+Single edge difference,0.15379485,9,False
+Median edge difference,0.14134355,9,False
+Single structural difference,0.42278695,5,True
+Median structural difference,0.41757295,6,False
+Reference variation,0.32537973,3,True
+Common raw difference,0.21682177,3,True
+Common normalized difference,0.2106955,8,False

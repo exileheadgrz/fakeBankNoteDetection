@@ -1,0 +1,16 @@
+image_id,file,folder_label,gpt_prediction,source,source_sha256
+image_3720,runs/reference_review/images/image_3720.webp,fake,Real Money,archive/data/data/fake/500/fiprqjno_rs-500-reverse-side_625x300_14_December_22.webp,0edbbc321755d2aab6ec25581a87fa84009e55d33d622b23cd0e0af2272b58d4
+image_0042,runs/reference_review/images/image_0042.jpg,real,Real Money,archive/data/data/real/500/IMG_20180120_122920_HDR.jpg,d044ea9f99bec9b7291b8c660fc4e0c7434d1ee863c42bfb1429edfde52be4dd
+image_0494,runs/reference_review/images/image_0494.jpg,real,Real Money,archive/data/data/real/500/IMG_20180120_122712_HDR.jpg,fb32d858556e2bde29f7bb0cd0e08819016b12316c163c3df1c84a974a0eea9c
+image_1032,runs/reference_review/images/image_1032.jpg,real,Real Money,archive/data/data/real/500/IMG_20180120_122907_HDR.jpg,218ac4d574808cb560931f178e678b51c4d868e8e11406264e4cab631c3ec177
+image_1054,runs/reference_review/images/image_1054.jpg,real,Real Money,archive/data/data/real/500/IMG20221010133728.jpg,7e591858e58078554816b2566d0b233176f7975c47d22eda7f197afd6a25a023
+image_1229,runs/reference_review/images/image_1229.jpg,real,Real Money,archive/data/data/real/500/IMG20220901124009.jpg,ae8b70e61e708920f2f886f90ebbde48be17f6cc9e601839b6da59709502af81
+image_1542,runs/reference_review/images/image_1542.jpg,real,Real Money,archive/data/data/real/500/65.jpg,598b17d7e8e90f869466f73857ccfed244658c84e051b5a4b9bcb850a40c18d0
+image_1882,runs/reference_review/images/image_1882.jpg,real,Real Money,archive/data/data/real/500/IMG20221010133730.jpg,c75477051bb1bf5a1fe2dda53d08783c09b86cefc38fe69684e6a5e253851b0c
+image_2347,runs/reference_review/images/image_2347.jpg,real,Real Money,archive/data/data/real/500/IMG_20180120_122728_HDR.jpg,ea4ac54710aaa6e0384de0661283aff7e0bf544e312b4c11e284a5c56cbb7c55
+image_2659,runs/reference_review/images/image_2659.jpg,real,Real Money,archive/data/data/real/500/IMG_20180120_122640_HDR.jpg,8f154cb9d56f9270fe02b2785a4594051a79eb7f0499bbda3c2c906440753dff
+image_2678,runs/reference_review/images/image_2678.jpg,real,Real Money,archive/data/data/real/500/IMG_20180120_122944_HDR.jpg,3c70ed6c45aa4d6ee12fa77f39a97138f916c7c7fe0ce3fa47c6a80cf3efbc4d
+image_2815,runs/reference_review/images/image_2815.jpg,real,Real Money,archive/data/data/real/500/3.jpg,6617424e49e6e0be86520a04732ea092e797a736508c2cd86ba57774c7635e56
+image_3200,runs/reference_review/images/image_3200.jpg,real,Real Money,archive/data/data/real/500/IMG_20180120_122857_HDR.jpg,564d76c7879774060a8d19f8bbe18d496713d2705a7445c97a21348e69305041
+image_3585,runs/reference_review/images/image_3585.jpg,real,Real Money,archive/data/data/real/500/59.jpg,54c767ddbafe3a1c5bb59c0dfd6a42425163a8af6f37e58b77389d7a5a88a73e
+image_3846,runs/reference_review/images/image_3846.jpg,real,Real Money,archive/data/data/real/500/IMG20221010133255.jpg,923b600acd6a524cb14a8c706ff13c32f877c8f448611878ce1c5f8530cfdd20

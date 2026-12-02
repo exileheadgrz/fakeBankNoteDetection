@@ -1,0 +1,409 @@
+{
+  "trial_scores": [
+    {
+      "id": "query",
+      "file": "/Users/grz/Documents/dataai/CSC_51073_EP/project/fakeBankNoteDetection/runs/gpt_archive_blind/images/image_3720.webp",
+      "matches": 131,
+      "inliers": 82,
+      "inlier_ratio": 0.6259541984732825,
+      "coverage": 0.5163950059735513,
+      "valid": true,
+      "raw_difference": 0.3401559591293335,
+      "normalized_difference": 0.44520103931427,
+      "edge_difference": 0.15379485487937927,
+      "median_edge_difference": 0.14134354889392853
+    },
+    {
+      "id": "control_1",
+      "file": "/Users/grz/Documents/dataai/CSC_51073_EP/project/fakeBankNoteDetection/classification_images/train/OR money/500_0aa16f8dfc75cc42.jpg",
+      "matches": 27,
+      "inliers": 11,
+      "inlier_ratio": 0.4074074074074074,
+      "coverage": 0.1822360747659428,
+      "valid": false
+    },
+    {
+      "id": "control_4",
+      "file": "/Users/grz/Documents/dataai/CSC_51073_EP/project/fakeBankNoteDetection/classification_images/train/OR money/500_2fce634fc6a4da2b.jpg",
+      "matches": 55,
+      "inliers": 27,
+      "inlier_ratio": 0.4909090909090909,
+      "coverage": 0.14244276302009948,
+      "valid": true,
+      "raw_difference": 0.45662087202072144,
+      "normalized_difference": 0.5959721803665161,
+      "edge_difference": 0.19875694811344147,
+      "median_edge_difference": 0.2136726826429367
+    },
+    {
+      "id": "control_14",
+      "file": "/Users/grz/Documents/dataai/CSC_51073_EP/project/fakeBankNoteDetection/classification_images/train/OR money/500_638c746ca1259a20.jpg",
+      "matches": 53,
+      "inliers": 19,
+      "inlier_ratio": 0.3584905660377358,
+      "coverage": 0.10368713977714056,
+      "valid": false
+    },
+    {
+      "id": "control_15",
+      "file": "/Users/grz/Documents/dataai/CSC_51073_EP/project/fakeBankNoteDetection/classification_images/train/OR money/500_6e9147731c7b226e.jpg",
+      "matches": 47,
+      "inliers": 27,
+      "inlier_ratio": 0.574468085106383,
+      "coverage": 0.07409290073471686,
+      "valid": false
+    },
+    {
+      "id": "control_18",
+      "file": "/Users/grz/Documents/dataai/CSC_51073_EP/project/fakeBankNoteDetection/classification_images/train/OR money/500_8955637a0940e965.jpg",
+      "matches": 36,
+      "inliers": 18,
+      "inlier_ratio": 0.5,
+      "coverage": 0.12656483825832784,
+      "valid": true,
+      "raw_difference": 0.6720659136772156,
+      "normalized_difference": 0.8788188695907593,
+      "edge_difference": 0.26370227336883545,
+      "median_edge_difference": 0.2803436815738678
+    },
+    {
+      "id": "control_21",
+      "file": "/Users/grz/Documents/dataai/CSC_51073_EP/project/fakeBankNoteDetection/classification_images/train/OR money/500_9a7b50bd8273b057.jpg",
+      "matches": 62,
+      "inliers": 29,
+      "inlier_ratio": 0.46774193548387094,
+      "coverage": 0.055785032605420136,
+      "valid": false
+    },
+    {
+      "id": "control_25",
+      "file": "/Users/grz/Documents/dataai/CSC_51073_EP/project/fakeBankNoteDetection/classification_images/train/OR money/500_c22e019c2ca1951f.jpg",
+      "matches": 39,
+      "inliers": 15,
+      "inlier_ratio": 0.38461538461538464,
+      "coverage": 0.07575784583597801,
+      "valid": false
+    },
+    {
+      "id": "control_27",
+      "file": "/Users/grz/Documents/dataai/CSC_51073_EP/project/fakeBankNoteDetection/classification_images/train/OR money/500_ce0331a4987f68d3.jpg",
+      "matches": 45,
+      "inliers": 17,
+      "inlier_ratio": 0.37777777777777777,
+      "coverage": 0.05910313829770305,
+      "valid": false
+    },
+    {
+      "id": "control_28",
+      "file": "/Users/grz/Documents/dataai/CSC_51073_EP/project/fakeBankNoteDetection/classification_images/train/OR money/500_e08450b38089a747.jpg",
+      "matches": 67,
+      "inliers": 29,
+      "inlier_ratio": 0.43283582089552236,
+      "coverage": 0.3630347596574126,
+      "valid": true,
+      "raw_difference": 0.533203661441803,
+      "normalized_difference": 0.592479944229126,
+      "edge_difference": 0.25377216935157776,
+      "median_edge_difference": 0.27878057956695557
+    },
+    {
+      "id": "control_31",
+      "file": "/Users/grz/Documents/dataai/CSC_51073_EP/project/fakeBankNoteDetection/classification_images/train/OR money/500_ebabb45d036da249.jpg",
+      "matches": 72,
+      "inliers": 40,
+      "inlier_ratio": 0.5555555555555556,
+      "coverage": 0.26176904905048304,
+      "valid": true,
+      "raw_difference": 0.3559403419494629,
+      "normalized_difference": 0.5802049040794373,
+      "edge_difference": 0.20509563386440277,
+      "median_edge_difference": 0.23016968369483948
+    },
+    {
+      "id": "control_34",
+      "file": "/Users/grz/Documents/dataai/CSC_51073_EP/project/fakeBankNoteDetection/classification_images/train/OR money/500_f28c4b0d59456694.jpg",
+      "matches": 35,
+      "inliers": 22,
+      "inlier_ratio": 0.6285714285714286,
+      "coverage": 0.041875673496796745,
+      "valid": false
+    },
+    {
+      "id": "control_35",
+      "file": "/Users/grz/Documents/dataai/CSC_51073_EP/project/fakeBankNoteDetection/classification_images/train/OR money/500_f4d94b8538f0c08e.jpg",
+      "matches": 66,
+      "inliers": 25,
+      "inlier_ratio": 0.3787878787878788,
+      "coverage": 0.25582832963966046,
+      "valid": true,
+      "raw_difference": 0.5253812670707703,
+      "normalized_difference": 0.6040313839912415,
+      "edge_difference": 0.23531073331832886,
+      "median_edge_difference": 0.23945178091526031
+    }
+  ],
+  "extra_scores": [
+    {
+      "id": "query",
+      "single_raw_inner": 0.3135146200656891,
+      "median_raw_inner": 0.3000505268573761,
+      "minimum_raw_inner": 0.22372448444366455,
+      "median_norm_inner": 0.2834506332874298,
+      "tile_mean": 3.071029009591646,
+      "tile_texture": 1.3860447030703023,
+      "tile_edge_density": 1.3316410383006547
+    },
+    {
+      "id": "image_0042",
+      "single_raw_inner": 0.12853699922561646,
+      "median_raw_inner": 0.13608486950397491,
+      "minimum_raw_inner": 0.11830975115299225,
+      "median_norm_inner": 0.253195196390152,
+      "tile_mean": 1.297757296887988,
+      "tile_texture": 0.8283862485349468,
+      "tile_edge_density": 1.1075766054487526
+    },
+    {
+      "id": "image_0494",
+      "single_raw_inner": 0.17391161620616913,
+      "median_raw_inner": 0.17743712663650513,
+      "minimum_raw_inner": 0.13625404238700867,
+      "median_norm_inner": 0.2551325857639313,
+      "tile_mean": 2.1903190630273297,
+      "tile_texture": 1.7439888940791872,
+      "tile_edge_density": 1.3131221482505342
+    },
+    {
+      "id": "image_1032",
+      "single_raw_inner": 0.10723333805799484,
+      "median_raw_inner": 0.11651592701673508,
+      "minimum_raw_inner": 0.09700608253479004,
+      "median_norm_inner": 0.2332417070865631,
+      "tile_mean": 1.598117618617886,
+      "tile_texture": 0.891866645559488,
+      "tile_edge_density": 0.8496000584905264
+    },
+    {
+      "id": "image_1054",
+      "single_raw_inner": 0.12769946455955505,
+      "median_raw_inner": 0.13472923636436462,
+      "minimum_raw_inner": 0.10322752594947815,
+      "median_norm_inner": 0.20614643394947052,
+      "tile_mean": 1.7948717587248766,
+      "tile_texture": 0.6625823869199986,
+      "tile_edge_density": 2.933689277124808
+    },
+    {
+      "id": "image_1229",
+      "single_raw_inner": 0.17627009749412537,
+      "median_raw_inner": 0.16662392020225525,
+      "minimum_raw_inner": 0.12996739149093628,
+      "median_norm_inner": 0.3971559703350067,
+      "tile_mean": 3.575837565748619,
+      "tile_texture": 1.3232983172316948,
+      "tile_edge_density": 4.692635318371709
+    },
+    {
+      "id": "image_1390",
+      "single_raw_inner": 0.5214025974273682,
+      "median_raw_inner": 0.4723988473415375,
+      "minimum_raw_inner": 0.38789141178131104,
+      "median_norm_inner": 0.430622935295105,
+      "tile_mean": 2.5602264100873255,
+      "tile_texture": 2.3562292498700885,
+      "tile_edge_density": 1.3005593494754781
+    },
+    {
+      "id": "image_1542",
+      "single_raw_inner": 0.1655636578798294,
+      "median_raw_inner": 0.15623821318149567,
+      "minimum_raw_inner": 0.04235869646072388,
+      "median_norm_inner": 0.14039364457130432,
+      "tile_mean": 1.2501988374463275,
+      "tile_texture": 0.9572359924308286,
+      "tile_edge_density": 1.1108743150610239
+    },
+    {
+      "id": "image_1877",
+      "single_raw_inner": 0.6947417855262756,
+      "median_raw_inner": 0.6588868498802185,
+      "minimum_raw_inner": 0.5660391449928284,
+      "median_norm_inner": 0.5367297530174255,
+      "tile_mean": 3.616331243470047,
+      "tile_texture": 3.3146700462406824,
+      "tile_edge_density": 3.2637992426285742
+    },
+    {
+      "id": "image_1882",
+      "single_raw_inner": 0.15351524949073792,
+      "median_raw_inner": 0.18788067996501923,
+      "minimum_raw_inner": 0.13903233408927917,
+      "median_norm_inner": 0.3411117196083069,
+      "tile_mean": 4.659850295064627,
+      "tile_texture": 1.1480478744184726,
+      "tile_edge_density": 1.8542794259499462
+    },
+    {
+      "id": "image_2347",
+      "single_raw_inner": 0.21030616760253906,
+      "median_raw_inner": 0.21070198714733124,
+      "minimum_raw_inner": 0.1498161256313324,
+      "median_norm_inner": 0.2590356767177582,
+      "tile_mean": 1.798190386830208,
+      "tile_texture": 1.8910726843831263,
+      "tile_edge_density": 1.5827147909961177
+    },
+    {
+      "id": "image_2659",
+      "single_raw_inner": 0.3774641752243042,
+      "median_raw_inner": 0.35334280133247375,
+      "minimum_raw_inner": 0.2557642161846161,
+      "median_norm_inner": 0.3235339820384979,
+      "tile_mean": 2.1941995149876945,
+      "tile_texture": 2.4152778998239266,
+      "tile_edge_density": 2.098908102257482
+    },
+    {
+      "id": "image_2678",
+      "single_raw_inner": 0.2771926522254944,
+      "median_raw_inner": 0.24985834956169128,
+      "minimum_raw_inner": 0.20246054232120514,
+      "median_norm_inner": 0.2683148682117462,
+      "tile_mean": 2.0314477334368246,
+      "tile_texture": 0.7480619695255316,
+      "tile_edge_density": 1.9225741856257408
+    },
+    {
+      "id": "image_2815",
+      "single_raw_inner": 0.14488302171230316,
+      "median_raw_inner": 0.15744732320308685,
+      "minimum_raw_inner": 0.12014073878526688,
+      "median_norm_inner": 0.22639796137809753,
+      "tile_mean": 1.2339696141876744,
+      "tile_texture": 1.2445400234828339,
+      "tile_edge_density": 1.1864312509115498
+    },
+    {
+      "id": "image_3200",
+      "single_raw_inner": 0.11739550530910492,
+      "median_raw_inner": 0.13050635159015656,
+      "minimum_raw_inner": 0.10237424075603485,
+      "median_norm_inner": 0.17175652086734772,
+      "tile_mean": 1.0934666036233678,
+      "tile_texture": 0.8322961100938229,
+      "tile_edge_density": 1.1043047071942749
+    },
+    {
+      "id": "image_3585",
+      "single_raw_inner": 0.1482762098312378,
+      "median_raw_inner": 0.15973106026649475,
+      "minimum_raw_inner": 0.12721700966358185,
+      "median_norm_inner": 0.22677834331989288,
+      "tile_mean": 1.2304478134617831,
+      "tile_texture": 1.2372375164821101,
+      "tile_edge_density": 1.3604791334586224
+    },
+    {
+      "id": "image_3593",
+      "single_raw_inner": 0.3373708426952362,
+      "median_raw_inner": 0.32770705223083496,
+      "minimum_raw_inner": 0.3070734441280365,
+      "median_norm_inner": 0.4841163754463196,
+      "tile_mean": 4.452221519896724,
+      "tile_texture": 2.6268071951784298,
+      "tile_edge_density": 2.402146286881616
+    },
+    {
+      "id": "image_3846",
+      "single_raw_inner": 0.11673108488321304,
+      "median_raw_inner": 0.11584155261516571,
+      "minimum_raw_inner": 0.07984216511249542,
+      "median_norm_inner": 0.2484656274318695,
+      "tile_mean": 1.5536449734514528,
+      "tile_texture": 0.9921419067932052,
+      "tile_edge_density": 3.765211360169656
+    }
+  ],
+  "common_scores": [
+    {
+      "id": "query",
+      "common_raw": 0.21682177484035492,
+      "common_normalized": 0.21069550514221191
+    },
+    {
+      "id": "image_0042",
+      "common_raw": 0.09593459963798523,
+      "common_normalized": 0.21481743454933167
+    },
+    {
+      "id": "image_0494",
+      "common_raw": 0.14497128129005432,
+      "common_normalized": 0.288666695356369
+    },
+    {
+      "id": "image_1032",
+      "common_raw": 0.08531178534030914,
+      "common_normalized": 0.207585409283638
+    },
+    {
+      "id": "image_1054",
+      "common_raw": 0.07831404358148575,
+      "common_normalized": 0.1464291214942932
+    },
+    {
+      "id": "image_1229",
+      "common_raw": 0.16871200501918793,
+      "common_normalized": 0.36863479018211365
+    },
+    {
+      "id": "image_1542",
+      "common_raw": 0.030302243307232857,
+      "common_normalized": 0.03703994303941727
+    },
+    {
+      "id": "image_1882",
+      "common_raw": 0.12632544338703156,
+      "common_normalized": 0.26170793175697327
+    },
+    {
+      "id": "image_2347",
+      "common_raw": 0.23330599069595337,
+      "common_normalized": 0.3470250368118286
+    },
+    {
+      "id": "image_2659",
+      "common_raw": 0.2740769386291504,
+      "common_normalized": 0.34021732211112976
+    },
+    {
+      "id": "image_2678",
+      "common_raw": 0.20526933670043945,
+      "common_normalized": 0.2135646939277649
+    },
+    {
+      "id": "image_2815",
+      "common_raw": 0.1584680825471878,
+      "common_normalized": 0.14056037366390228
+    },
+    {
+      "id": "image_3200",
+      "common_raw": 0.07643407583236694,
+      "common_normalized": 0.16530820727348328
+    },
+    {
+      "id": "image_3585",
+      "common_raw": 0.1230098083615303,
+      "common_normalized": 0.13348740339279175
+    },
+    {
+      "id": "image_3593",
+      "common_raw": 0.5381205677986145,
+      "common_normalized": 0.5303786993026733
+    },
+    {
+      "id": "image_3846",
+      "common_raw": 0.0795661062002182,
+      "common_normalized": 0.09650085121393204
+    }
+  ]
+}

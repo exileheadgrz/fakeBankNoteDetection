@@ -1,0 +1,22 @@
+{
+  "target": "image_3720",
+  "template": "classification_images/train/OR money/500_02da0cf552163347.jpg",
+  "target_sha256": "0edbbc321755d2aab6ec25581a87fa84009e55d33d622b23cd0e0af2272b58d4",
+  "template_sha256": "02da0cf5521633476381ec7f3589bdc9306ceabebb3937b33e18062ea48f07b0",
+  "score": 86.8758773803711,
+  "rank": 3,
+  "review": true,
+  "images": 15,
+  "alignment_failures": 0,
+  "reviewed_fake": 1,
+  "reviewed_real": 4,
+  "watermark_roi_xyxy": [
+    80,
+    42,
+    190,
+    114
+  ],
+  "decision": "Five highest single-template grayscale difference scores enter review; no automatic Fake classification.",
+  "notes": "Same selected archive case and fourteen provisional Real controls. Otsu shows intensity segmentation only. Canny convex hull is an approximate image mask; rectangle geometry is measured before homography. No independent validation or physical watermark evidence. No model retraining or new GPT prediction.",
+  "opencv_version": "5.1.0"
+}

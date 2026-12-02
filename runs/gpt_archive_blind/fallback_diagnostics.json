@@ -1,0 +1,50 @@
+{
+  "scope": "Post-scoring diagnostics of four selected GPT misses; no new authenticity predictions.",
+  "opencv_version": "5.1.0",
+  "image_files": [
+    {
+      "file": "image_0576.jpg",
+      "sha256": "3bd7ff1b75f07d6106598ee999bb8d04eaaa14017ebeb63b355fce29f6442d62"
+    },
+    {
+      "file": "image_1086.jpeg",
+      "sha256": "4473f462df4d86f5b93146c424226e110ac73ad1098e48ddb78b9b6d55ec1066"
+    },
+    {
+      "file": "image_3345.png",
+      "sha256": "330310deb829b55b6154f34550333ec733e9c43b43618393888cd859006d861f"
+    },
+    {
+      "file": "image_3720.webp",
+      "sha256": "0edbbc321755d2aab6ec25581a87fa84009e55d33d622b23cd0e0af2272b58d4"
+    }
+  ],
+  "measurements": [
+    {
+      "Image": "image_0576",
+      "Width": 224,
+      "Height": 224,
+      "Laplacian variance": 1205.080611467262
+    },
+    {
+      "Image": "image_1086",
+      "Width": 100,
+      "Height": 100,
+      "Laplacian variance": 10368.682940640001
+    },
+    {
+      "Image": "image_3345",
+      "Width": 715,
+      "Height": 223,
+      "Laplacian variance": 1929.638030061355
+    },
+    {
+      "Image": "image_3720",
+      "Width": 1200,
+      "Height": 738,
+      "Laplacian variance": 51.8821556007112
+    }
+  ],
+  "reference_matching_run": false,
+  "multisensor_measurement_available": false
+}

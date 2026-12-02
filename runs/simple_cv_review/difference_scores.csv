@@ -1,0 +1,16 @@
+Image,Folder label,Difference score,Review
+image_2659,real,102.67297,True
+image_2347,real,87.54639,True
+image_3720,fake,86.87588,True
+image_1542,real,79.43111,True
+image_2678,real,73.910904,True
+image_1229,real,69.78213,False
+image_0494,real,65.04251,False
+image_2815,real,52.69835,False
+image_3846,real,49.57667,False
+image_1882,real,47.853897,False
+image_0042,real,47.63569,False
+image_3585,real,47.01298,False
+image_1032,real,46.881836,False
+image_1054,real,42.28077,False
+image_3200,real,37.53893,False

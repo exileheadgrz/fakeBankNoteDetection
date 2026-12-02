@@ -1,0 +1,269 @@
+{
+  "predictions": [
+    {
+      "image_id": "image_001",
+      "prediction": "Real Money",
+      "reason": "Folded 500-rupee note shows standard RBI wording, serial numbers and detailed engraving; the partial view limits certainty."
+    },
+    {
+      "image_id": "image_002",
+      "prediction": "Real Money",
+      "reason": "The 2000-rupee reverse has the standard satellite design and RBI wording; the low-resolution image limits certainty."
+    },
+    {
+      "image_id": "image_003",
+      "prediction": "Fake Money",
+      "reason": "The reverse explicitly says Children Bank of India and substitutes Five Hundred Number for the currency wording."
+    },
+    {
+      "image_id": "image_004",
+      "prediction": "Fake Money",
+      "reason": "A prominent SPECIMEN stamp and all-zero serial numbers identify a sample note."
+    },
+    {
+      "image_id": "image_005",
+      "prediction": "Not a Banknote",
+      "reason": "The image shows an outdoor wrench sculpture and a red mechanical object."
+    },
+    {
+      "image_id": "image_006",
+      "prediction": "Fake Money",
+      "reason": "The note clearly says Children Bank of India and carries toy-style wording."
+    },
+    {
+      "image_id": "image_007",
+      "prediction": "Real Money",
+      "reason": "The folded 2000-rupee reverse shows the standard satellite, denomination and fine patterns; only part is visible."
+    },
+    {
+      "image_id": "image_008",
+      "prediction": "Real Money",
+      "reason": "The 500-rupee reverse shows the expected Red Fort artwork, denomination and detailed border."
+    },
+    {
+      "image_id": "image_009",
+      "prediction": "Real Money",
+      "reason": "The complete 2000-rupee reverse has standard RBI wording, satellite artwork and fine patterned printing."
+    },
+    {
+      "image_id": "image_010",
+      "prediction": "Fake Money",
+      "reason": "The reverse says Children Bank of India instead of Reserve Bank of India."
+    },
+    {
+      "image_id": "image_011",
+      "prediction": "Fake Money",
+      "reason": "Children Bank of India, Full of Fun and Churan Label visibly mark novelty money."
+    },
+    {
+      "image_id": "image_012",
+      "prediction": "Fake Money",
+      "reason": "Despite heavy image noise, SPECIMEN COPY FOR EDUCATIONAL PURPOSE ONLY is visible on the note."
+    },
+    {
+      "image_id": "image_013",
+      "prediction": "Fake Money",
+      "reason": "Churan Label, coupon wording and all-zero serial numbers mark these as novelty notes."
+    },
+    {
+      "image_id": "image_014",
+      "prediction": "Real Money",
+      "reason": "The 2000-rupee front has standard RBI wording, matching serial numbers, Gandhi engraving and a reflective strip."
+    },
+    {
+      "image_id": "image_015",
+      "prediction": "Fake Money",
+      "reason": "The reverse is labeled Children Bank of India and uses imitation currency wording."
+    },
+    {
+      "image_id": "image_016",
+      "prediction": "Fake Money",
+      "reason": "Children Bank of India and a substituted portrait clearly identify an altered novelty note."
+    },
+    {
+      "image_id": "image_017",
+      "prediction": "Fake Money",
+      "reason": "Manoranjan Bank of India and Full of Fun explicitly identify play money."
+    },
+    {
+      "image_id": "image_018",
+      "prediction": "Real Money",
+      "reason": "The folded reverse appears to have standard 2000-rupee RBI printing, though strong blur makes this uncertain."
+    },
+    {
+      "image_id": "image_019",
+      "prediction": "Fake Money",
+      "reason": "Children Bank of India, Churan Label and coupon wording are clearly visible."
+    },
+    {
+      "image_id": "image_020",
+      "prediction": "Real Money",
+      "reason": "The orange 200-rupee note shows standard RBI wording, Gandhi portrait and matching serial numbers; resolution is limited."
+    },
+    {
+      "image_id": "image_021",
+      "prediction": "Real Money",
+      "reason": "The folded 2000-rupee reverse has the expected satellite illustration and detailed patterns; the view is partial."
+    },
+    {
+      "image_id": "image_022",
+      "prediction": "Real Money",
+      "reason": "The 500-rupee front has standard RBI wording and detailed engraving; the repeated-digit serial alone is inconclusive."
+    },
+    {
+      "image_id": "image_023",
+      "prediction": "Real Money",
+      "reason": "The visible 500-rupee corner has standard denomination printing and fine portrait patterns; the crop limits certainty."
+    },
+    {
+      "image_id": "image_024",
+      "prediction": "Real Money",
+      "reason": "The 2000-rupee front shows standard RBI text, matching serial numbers and reflective security-strip segments."
+    },
+    {
+      "image_id": "image_025",
+      "prediction": "Real Money",
+      "reason": "The 500-rupee reverse has RBI wording, a Red Fort illustration and the expected denomination layout."
+    },
+    {
+      "image_id": "image_026",
+      "prediction": "Real Money",
+      "reason": "The folded 2000-rupee reverse shows the standard satellite and ornamental border; only part is visible."
+    },
+    {
+      "image_id": "image_027",
+      "prediction": "Fake Money",
+      "reason": "Children Bank of India, Churan Label and Full on Masti clearly mark play money."
+    },
+    {
+      "image_id": "image_028",
+      "prediction": "Fake Money",
+      "reason": "The partially covered note visibly says Children Bank of India and Full on Masti."
+    },
+    {
+      "image_id": "image_029",
+      "prediction": "Real Money",
+      "reason": "The folded 500-rupee front has standard RBI wording, matching serial numbers and detailed Gandhi engraving."
+    },
+    {
+      "image_id": "image_030",
+      "prediction": "Fake Money",
+      "reason": "Children Bank of India and Full of Fun explicitly identify novelty currency."
+    },
+    {
+      "image_id": "image_031",
+      "prediction": "Fake Money",
+      "reason": "Children Bank of India, Full on Masti and Churan Label are printed on the note."
+    },
+    {
+      "image_id": "image_032",
+      "prediction": "Real Money",
+      "reason": "The worn 10-rupee note has conventional RBI wording, serial numbers and a naturally creased Gandhi portrait."
+    },
+    {
+      "image_id": "image_033",
+      "prediction": "Real Money",
+      "reason": "The 500-rupee reverse has standard RBI text, Red Fort artwork and fine patterned printing."
+    },
+    {
+      "image_id": "image_034",
+      "prediction": "Fake Money",
+      "reason": "Full of Fun and Children Bank wording remain visible despite the blur."
+    },
+    {
+      "image_id": "image_035",
+      "prediction": "Fake Money",
+      "reason": "The note prominently reads Children Bank of India."
+    },
+    {
+      "image_id": "image_036",
+      "prediction": "Fake Money",
+      "reason": "Children Bank of India, Churan Label and coupon wording mark a novelty note."
+    },
+    {
+      "image_id": "image_037",
+      "prediction": "Real Money",
+      "reason": "The held 2000-rupee note has standard RBI wording, matching serial numbers and a reflective security strip."
+    },
+    {
+      "image_id": "image_038",
+      "prediction": "Real Money",
+      "reason": "The 2000-rupee reverse shows standard RBI text, satellite artwork and detailed ornamental printing."
+    },
+    {
+      "image_id": "image_039",
+      "prediction": "Real Money",
+      "reason": "The 2000-rupee front has conventional RBI wording, matching serial numbers and reflective security-strip segments."
+    },
+    {
+      "image_id": "image_040",
+      "prediction": "Real Money",
+      "reason": "The purple 100-rupee note has standard RBI wording, matching serial numbers and a reflective security strip."
+    },
+    {
+      "image_id": "image_041",
+      "prediction": "Fake Money",
+      "reason": "Full on Masti, Churan Label and Children Bank wording visibly identify play money."
+    },
+    {
+      "image_id": "image_042",
+      "prediction": "Fake Money",
+      "reason": "The main lower-right denomination and lower-left printed panel appear erased, suggesting a digitally altered note; uncertain."
+    },
+    {
+      "image_id": "image_043",
+      "prediction": "Not a Banknote",
+      "reason": "The image shows a pair of black over-ear headphones."
+    },
+    {
+      "image_id": "image_044",
+      "prediction": "Not a Banknote",
+      "reason": "The image shows a wired headset with a microphone and audio plugs."
+    },
+    {
+      "image_id": "image_045",
+      "prediction": "Not a Banknote",
+      "reason": "The image shows a small wrench-shaped keychain."
+    },
+    {
+      "image_id": "image_046",
+      "prediction": "Real Money",
+      "reason": "The visible 500-rupee front has detailed Gandhi engraving, conventional RBI text and reflective strip segments; the crop limits certainty."
+    },
+    {
+      "image_id": "image_047",
+      "prediction": "Real Money",
+      "reason": "The partial reverse shows fine Red Fort engraving and the standard ornamental border; the small crop makes this uncertain."
+    },
+    {
+      "image_id": "image_048",
+      "prediction": "Real Money",
+      "reason": "The folded 2000-rupee reverse shows standard RBI wording and language-panel printing; only part is visible."
+    },
+    {
+      "image_id": "image_049",
+      "prediction": "Fake Money",
+      "reason": "Gandhi is depicted wearing an added blue surgical mask, visibly altering the banknote design."
+    },
+    {
+      "image_id": "image_050",
+      "prediction": "Fake Money",
+      "reason": "Children Bank of India, Full on Masti and Churan Label clearly mark novelty currency."
+    },
+    {
+      "image_id": "image_051",
+      "prediction": "Real Money",
+      "reason": "The cropped 500-rupee reverse has standard Hindi RBI wording, language panel and fine patterned printing."
+    },
+    {
+      "image_id": "image_052",
+      "prediction": "Real Money",
+      "reason": "The 500-rupee reverse shows detailed Red Fort artwork and the standard denomination and border design."
+    },
+    {
+      "image_id": "image_053",
+      "prediction": "Fake Money",
+      "reason": "Children Bank of India, Full on Masti and Churan Label explicitly identify play money."
+    }
+  ]
+}

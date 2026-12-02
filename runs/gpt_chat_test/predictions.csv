@@ -1,0 +1,54 @@
+image_id,split_path,prediction,reason,sha256
+image_01,test/fake money/2000_127e3dca4cb3a7c9.png,Fake Money,Toy-bank and novelty wording is visible.,127e3dca4cb3a7c97eb6b9eff29410ad611ff8d9b530197b4b9ead687382b512
+image_02,test/not a banknote/wrench_image_0033.jpg,Not a Banknote,A wrench-shaped keyring is shown.,9b78287912e00d132a72c406c84ec04d0455f299aee75e1037154735982b87ad
+image_03,test/OR money/2000_7ff0144a2b2b49b2.jpg,Real Money,"The visible issuer, serial number and note design appear consistent with an ordinary banknote.",7ff0144a2b2b49b205ef028c61c5c28a16dcba7c1d8248cc0d79194babee8324
+image_04,test/fake money/500_50e8102ca2053450.jpg,Fake Money,The issuer and promise wording indicate a novelty reproduction.,50e8102ca20534509b80ab755bcd47f2f709dcb23c293dfe63750c066ca4d2a1
+image_05,test/OR money/10_b4db1bc07df18d65.jpg,Real Money,"The worn note has an ordinary issuer, serial number and printed layout.",b4db1bc07df18d65cee06e4f3d9505b4535f48e0b03610699819e79e8b52c19f
+image_06,test/OR money/500_88ca00ccfea95b1e.jpg,Real Money,The reverse design and printed denomination appear consistent with an ordinary banknote.,88ca00ccfea95b1ec22659ba11a9b28f0c818d8b6b1b5310db5b08529d51c4bb
+image_07,test/fake money/500_c8ec7e37f9739637.jpg,Fake Money,CHILDREN BANK OF INDIA and novelty wording are visible.,c8ec7e37f9739637facbe158c82f88083c26cb0b4a13e50db33f6fbeb5698ae8
+image_08,test/fake money/2000_166df5242a97068c.jpg,Real Money,"Ordinary issuer wording, serial numbers and note layout are visible.",166df5242a97068cd2b3753afe61105d2689a29cd6f7264e02fc02251dad323c
+image_09,test/OR money/500_eb6ddf0832776915.jpg,Real Money,The reverse has ordinary denomination and issuer wording.,eb6ddf0832776915476daa5a44293d4ced48333e6142f83f5eae2db6a3888eb1
+image_10,test/OR money/500_f7c06d6f61439f82.jpg,Real Money,The partial reverse design looks consistent with a banknote; the limited view makes this uncertain.,f7c06d6f61439f82721032fbf60a326a19a42d45c9746628c6e06fa8c454297b
+image_11,test/OR money/500_1f18e8e8b591f522.jpg,Real Money,"The visible serial number, promise wording and front design appear ordinary.",1f18e8e8b591f522fe4194df0b14f39299c884b09e9a80d501e183ddf45bf628
+image_12,test/fake money/2000_6d6d47a817d82967.png,Fake Money,The portrait is substituted and CHILDREN BANK OF INDIA is printed.,6d6d47a817d82967cb4c7dbb82e479c600449617a8ab1d334920bb10068ca597
+image_13,test/OR money/2000_7d6006253b474515.jpg,Real Money,"The issuer, serial number and front design appear consistent with an ordinary banknote.",7d6006253b47451554a669cb5280ea4d260cf75b0477ca27ffb9df6b8885ed1a
+image_14,test/fake money/500_12ede66445aa3822.jpg,Fake Money,Novelty wording including FULL ON MASTI and CHILDREN BANK is visible.,12ede66445aa3822dd263386ee01f7405c77d0a83279525148c0fdaa0ccfe065
+image_15,test/fake money/100_4b6f91bfcd036823.png,Fake Money,CHILDREN BANK OF INDIA is visible.,4b6f91bfcd036823999f94847002c0a83f52b9afc626ae4ce376a8b183b24ad8
+image_16,test/OR money/500_3ae3a6053d156510.jpg,Real Money,Ordinary reverse denomination and issuer wording are visible.,3ae3a6053d156510284f82ee72904d344251590719c05aca91a00b8075f7c621
+image_17,test/fake money/2000_6fc7d551e6f18f99.png,Fake Money,"A face mask has been added to the printed portrait, indicating an altered banknote image.",6fc7d551e6f18f992d4a1d34ec01888535660e698d22bc212440a8e3066812c1
+image_18,test/OR money/500_ac325e7d5d387aaa.jpg,Real Money,The folded note has an ordinary serial number and visible front design.,ac325e7d5d387aaabd4da6eb16dc9cac3bcfaa810606cf8ad5aef0cab2b3566c
+image_19,test/OR money/2000_eaf2613321b79a8e.jpg,Real Money,The partial reverse has ordinary issuer wording and a consistent note layout.,eaf2613321b79a8e7b0609a4b3d9c6ddf6a81fa38b591a5586a1cc9e2501af6e
+image_20,test/OR money/2000_2b96e9ff73a0ed4c.jpg,Real Money,"The issuer, serial number and front design appear ordinary.",2b96e9ff73a0ed4c3f1df525640f7d6cd9fb3bffedb37f4c450a79edc8519f66
+image_21,test/fake money/10_7aced8b033e23ed4.jpeg,Fake Money,CHILDREN BANK OF INDIA and promotional wording are visible despite image noise.,7aced8b033e23ed4ad52ce5a67edc37be609387ce32ed4f85fe974bf6958dc3c
+image_22,test/not a banknote/wrench_image_0012.jpg,Not a Banknote,An outdoor wrench sculpture is shown.,c1da6dfc123662adce67d0b38ed016fedc9daa1462a0b319f2b19f83b4501642
+image_23,test/OR money/500_20bf6eabaa068884.jpg,Real Money,The partial reverse design and printed issuer appear ordinary.,20bf6eabaa0688845cccd23e5e1765b77c6735fec272fdaf7c993037e15bfd70
+image_24,test/fake money/2000_26369bccb1b9df38.png,Fake Money,"CHILDREN BANK OF INDIA, coupons and CHURAN wording are visible.",26369bccb1b9df38eafac9859754fd39081058c5f227eaab4e9c68413ae101ec
+image_25,test/OR money/500_09a7329f2b98b880.jpg,Real Money,The issuer and design appear ordinary; a repeated-digit serial alone does not establish a fake.,09a7329f2b98b880148243653890e959db5439d742787fae8f194991ea2af8a2
+image_26,test/OR money/2000_9dda3e2b21169500.jpg,Real Money,The folded reverse has an ordinary spacecraft design and denomination.,9dda3e2b211695003f2aff3832c01a92a1984824fbaf175edd3072a90337db5e
+image_27,test/OR money/200_57fbf1a862e6bdb9.jpg,Real Money,"Ordinary issuer wording, serial number and front design are visible.",57fbf1a862e6bdb95c0677d1af23dfa2bd20ee44373d9011b921cdde409b4aba
+image_28,test/fake money/500_519710e042c71ba4.jpg,Fake Money,The reverse issuer wording reads CHILDREN BANK rather than the ordinary issuer.,519710e042c71ba4fa4fedc51f66e59eda326193826a01aa15d696b0526773c1
+image_29,test/OR money/2000_e44d2f9bc43ec423.jpg,Real Money,The reverse has ordinary issuer and denomination wording.,e44d2f9bc43ec423d4e17bde155b6d26816008127fbcb37b9708372427746180
+image_30,test/fake money/500_34e56c3abc9ef0d9.jpg,Fake Money,"SPECIMEN and a zero serial indicate a sample image, grouped with non-genuine notes for this three-class task.",34e56c3abc9ef0d9b38b8debf41b03c85587bcabe273b8aa192ea3a68fd98abc
+image_31,test/fake money/500_d6d42f3f343a52b2.jpg,Fake Money,CHILDREN BANK OF INDIA and FIVE HUNDRED NUMBER are visible.,d6d42f3f343a52b21977ec58ad8585de0bab6a02872fe1ea93f9ce3f2902d165
+image_32,test/fake money/500_3d95eb6e9b9eaeb0.jpg,Fake Money,CHILDREN BANK OF INDIA and FULL ON MASTI are visible.,3d95eb6e9b9eaeb05b601da572d38a9f430200a938f780bd396d64f45c540198
+image_33,test/fake money/2000_e4af00e1c801f889.png,Fake Money,CHILDREN BANK OF INDIA and FULL OF FUN are visible.,e4af00e1c801f889ab1ea84cc42e593ef810ba040c26aedb6c658f6ceedc5c45
+image_34,test/fake money/500_794608e5239498a4.jpg,Fake Money,CHURAN LABEL and FULL ON MASTI identify a novelty reproduction.,794608e5239498a4a1bef8d8a9a16841ceab365e93e09f4d5c09c05732b2115f
+image_35,test/OR money/2000_2ce99f90ad018293.jpg,Real Money,"Ordinary issuer wording, serial number and front design are visible.",2ce99f90ad0182935917dfba4b64253ce0c6051437240efbb1d8bf7a8e2cebc1
+image_36,test/fake money/2000_d6a5d79aa84462dc.png,Fake Money,CHILDREN BANK OF INDIA and CHURAN wording are visible.,d6a5d79aa84462dcdd60610dfaaf710674a5d2e44242736c2f29f765fa05d917
+image_37,test/OR money/2000_dcd1017a4715ca8b.jpg,Real Money,The blurred folded reverse appears ordinary; the limited detail makes this uncertain.,dcd1017a4715ca8b536d1da2bec5a17eeb7a6348a8e1804b8704b0c6dad9e416
+image_38,test/OR money/500_a0d221f9a6633765.jpg,Real Money,The partial front design appears ordinary; the limited view makes this uncertain.,a0d221f9a6633765df3ad10f0c78d322885b8fd8d9b9aaa069165e224b4ebe69
+image_39,test/OR money/2000_0a3437a3443aaa4e.jpg,Real Money,Ordinary issuer and denomination wording are visible on the reverse.,0a3437a3443aaa4e762b6522c2df73ec0f0ff59715d3bd074672d76f8ec8bfe8
+image_40,test/fake money/2000_adb69cf5226c8af1.png,Fake Money,CHURAN LABEL and a promise to pay coupons are visible.,adb69cf5226c8af125f3add58ba64d5c74bb68908846d7f4c7134b3313ee0934
+image_41,test/fake money/2000_64e4be101b99f1cb.png,Fake Money,FULL OF FUN and toy-bank wording are visible.,64e4be101b99f1cb45d687daa5479d5c50e7fd971470e532eead04d4d728f5e8
+image_42,test/not a banknote/headphone_image_0024.jpg,Not a Banknote,Headphones are shown.,814a3dfa34875a2fd524edc8b8b2b382abf21b87bc9f6d1337563367bbd99058
+image_43,test/not a banknote/headphone_image_0004.jpg,Not a Banknote,A headset is shown.,473b4611fa1e4053ae9423e3fc808223841cc410edaf34b557a74db56be0d853
+image_44,test/fake money/500_8fde4d7ab04de112.jpg,Fake Money,CHILDREN BANK OF INDIA is visible.,8fde4d7ab04de11236ba800ad5758312a613f96ef65a23a30ef4630897307708
+image_45,test/fake money/2000_9e65100c87d37d39.png,Real Money,The reverse has ordinary issuer and denomination wording; image quality limits authentication.,9e65100c87d37d3960f6970f2abf84bbacac8e13e84ceaabb5ea577c8b6bd343
+image_46,test/OR money/500_12494e6e0f58053b.jpg,Real Money,The partial reverse design and denomination wording appear ordinary.,12494e6e0f58053b86decc620c1ca839c924a2859cbe7794f36f1337d32f78ac
+image_47,test/fake money/2000_6ed5ae16eb6d0ce8.png,Fake Money,"MANORANJAN BANK, FULL OF FUN and CHURAN LABEL identify novelty notes.",6ed5ae16eb6d0ce85eba4dc47f340b8c48c7301d051dc382ca90b320740a97f5
+image_48,test/OR money/2000_cbee8c83629031da.jpg,Real Money,The folded reverse has an ordinary spacecraft design and denomination.,cbee8c83629031da3127d608dc1ad4a591df88729abda2d585285aae85ff3a8e
+image_49,test/fake money/500_92c7017763de5a1b.jpg,Fake Money,"FULL ON MASTI, CHILDREN BANK and CHURAN LABEL are visible.",92c7017763de5a1b77709e31a8c00b411752e073ee03c68da191a9289f3c7db8
+image_50,test/OR money/100_f5a765f1ce4bb123.jpg,Real Money,"The issuer, serial number and front design appear ordinary.",f5a765f1ce4bb123735d3c56aa1dbd60f327f6046d4997a5544a94107d989b98
+image_51,test/OR money/500_477c02d57f095442.jpg,Real Money,"The serial number, issuer and front design appear ordinary.",477c02d57f0954424a90a9b80035e8b893e63ee373085541a8fb7a792d15c779
+image_52,test/fake money/500_208cd4dbd657ca65.jpg,Fake Money,"CHILDREN BANK OF INDIA, CHURAN LABEL and FULL ON MASTI are visible.",208cd4dbd657ca65c62a48287e31ac4553917ec94c7b03b8acb6c46860ed6be4
+image_53,test/OR money/2000_e28366b0fdae1cfa.jpg,Real Money,The folded reverse has an ordinary spacecraft design and denomination.,e28366b0fdae1cfa08eeed5f722b5657ed1f70773bf90a17d7837f694810995d

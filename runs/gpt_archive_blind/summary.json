@@ -1,0 +1,220 @@
+{
+  "overall": {
+    "n": 4010,
+    "fake_images": 60,
+    "real_images": 3950,
+    "correct": 3968,
+    "accuracy": 0.9895261845386534,
+    "fake_recall": 0.9166666666666666,
+    "fake_fnr": 0.08333333333333337,
+    "real_recall": 0.9906329113924051,
+    "real_false_alarm_rate": 0.009113924050632912,
+    "real_as_not_banknote_rate": 0.00025316455696202533,
+    "fake_precision": 0.6043956043956044,
+    "balanced_accuracy": 0.9536497890295359,
+    "confusion_matrix": [
+      [
+        55,
+        5,
+        0
+      ],
+      [
+        36,
+        3913,
+        1
+      ]
+    ]
+  },
+  "by_denomination": {
+    "10": {
+      "n": 835,
+      "fake_images": 0,
+      "real_images": 835,
+      "correct": 831,
+      "accuracy": 0.9952095808383233,
+      "fake_recall": null,
+      "fake_fnr": null,
+      "real_recall": 0.9952095808383233,
+      "real_false_alarm_rate": 0.004790419161676647,
+      "real_as_not_banknote_rate": 0.0,
+      "fake_precision": 0.0,
+      "balanced_accuracy": null,
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          831,
+          0
+        ]
+      ]
+    },
+    "20": {
+      "n": 773,
+      "fake_images": 1,
+      "real_images": 772,
+      "correct": 770,
+      "accuracy": 0.9961190168175937,
+      "fake_recall": 1.0,
+      "fake_fnr": 0.0,
+      "real_recall": 0.9961139896373057,
+      "real_false_alarm_rate": 0.0038860103626943004,
+      "real_as_not_banknote_rate": 0.0,
+      "fake_precision": 0.25,
+      "balanced_accuracy": 0.9980569948186528,
+      "confusion_matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          3,
+          769,
+          0
+        ]
+      ]
+    },
+    "50": {
+      "n": 749,
+      "fake_images": 1,
+      "real_images": 748,
+      "correct": 747,
+      "accuracy": 0.9973297730307076,
+      "fake_recall": 1.0,
+      "fake_fnr": 0.0,
+      "real_recall": 0.9973262032085561,
+      "real_false_alarm_rate": 0.00267379679144385,
+      "real_as_not_banknote_rate": 0.0,
+      "fake_precision": 0.3333333333333333,
+      "balanced_accuracy": 0.9986631016042781,
+      "confusion_matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          746,
+          0
+        ]
+      ]
+    },
+    "100": {
+      "n": 593,
+      "fake_images": 2,
+      "real_images": 591,
+      "correct": 588,
+      "accuracy": 0.9915682967959528,
+      "fake_recall": 1.0,
+      "fake_fnr": 0.0,
+      "real_recall": 0.9915397631133672,
+      "real_false_alarm_rate": 0.008460236886632826,
+      "real_as_not_banknote_rate": 0.0,
+      "fake_precision": 0.2857142857142857,
+      "balanced_accuracy": 0.9957698815566836,
+      "confusion_matrix": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          5,
+          586,
+          0
+        ]
+      ]
+    },
+    "200": {
+      "n": 445,
+      "fake_images": 1,
+      "real_images": 444,
+      "correct": 439,
+      "accuracy": 0.9865168539325843,
+      "fake_recall": 1.0,
+      "fake_fnr": 0.0,
+      "real_recall": 0.9864864864864865,
+      "real_false_alarm_rate": 0.013513513513513514,
+      "real_as_not_banknote_rate": 0.0,
+      "fake_precision": 0.14285714285714285,
+      "balanced_accuracy": 0.9932432432432432,
+      "confusion_matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          6,
+          438,
+          0
+        ]
+      ]
+    },
+    "500": {
+      "n": 477,
+      "fake_images": 45,
+      "real_images": 432,
+      "correct": 467,
+      "accuracy": 0.9790356394129979,
+      "fake_recall": 0.9333333333333333,
+      "fake_fnr": 0.06666666666666665,
+      "real_recall": 0.9837962962962963,
+      "real_false_alarm_rate": 0.016203703703703703,
+      "real_as_not_banknote_rate": 0.0,
+      "fake_precision": 0.8571428571428571,
+      "balanced_accuracy": 0.9585648148148148,
+      "confusion_matrix": [
+        [
+          42,
+          3,
+          0
+        ],
+        [
+          7,
+          425,
+          0
+        ]
+      ]
+    },
+    "2000": {
+      "n": 138,
+      "fake_images": 10,
+      "real_images": 128,
+      "correct": 126,
+      "accuracy": 0.9130434782608695,
+      "fake_recall": 0.8,
+      "fake_fnr": 0.19999999999999996,
+      "real_recall": 0.921875,
+      "real_false_alarm_rate": 0.0703125,
+      "real_as_not_banknote_rate": 0.0078125,
+      "fake_precision": 0.47058823529411764,
+      "balanced_accuracy": 0.8609375,
+      "confusion_matrix": [
+        [
+          8,
+          2,
+          0
+        ],
+        [
+          9,
+          118,
+          1
+        ]
+      ]
+    }
+  },
+  "always_real_baseline": {
+    "method": "Always predict Real Money",
+    "accuracy": 0.9850374064837906,
+    "fake_recall": 0.0,
+    "real_false_alarm_rate": 0.0,
+    "balanced_accuracy": 0.5
+  },
+  "label_status": "Provisional folder labels, not verified physical authenticity."
+}

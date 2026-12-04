@@ -1,0 +1,41 @@
+Image,Rotation,BANK lines,Issuer rule
+tiny_2000,0,No BANK line,unclear
+tiny_2000,90,No BANK line,unclear
+tiny_2000,180,No BANK line,unclear
+tiny_2000,270,No BANK line,unclear
+tilted_500,0,EN BANK OF INDUL,different
+tilted_500,90,EN BANK OF INDU,different
+tilted_500,180,TEN BANK OF INDI,different
+tilted_500,270,ZEN BANK OF INDIA,different
+remote_500,0,No BANK line,unclear
+remote_500,90,No BANK line,unclear
+remote_500,180,No BANK line,unclear
+remote_500,270,No BANK line,unclear
+two_small_2000,0,E BANK OF INDA | RESERTE BANK OF TOU,unclear
+two_small_2000,90,ERVE BANK OF NOA | RESERIE BANK OF NOUA,unclear
+two_small_2000,180,No BANK line,unclear
+two_small_2000,270,RYE BANK OF NOA,different
+small_50,0,No BANK line,unclear
+small_50,90,No BANK line,unclear
+small_50,180,No BANK line,unclear
+small_50,270,No BANK line,unclear
+diagonal_500,0,REN BANK OF INDU,different
+diagonal_500,90,CHILDREN BANK OF INDE,different
+diagonal_500,180,REN BANK OF INDIA,different
+diagonal_500,270,CHILDREN BANK OF INDE,different
+slanted_500,0,BEN BANK OF INDRA,different
+slanted_500,90,EN BANK OF INDR,different
+slanted_500,180,REN BANK OF INDIR,different
+slanted_500,270,MILDHEN BANK OF INDE,different
+angled_20,0,LESERVE BANK OF INDL,different
+angled_20,90,LESERVE BANK OF INDIA,different
+angled_20,180,RESERVE BANK OF INDIA,match
+angled_20,270,RESERVE BANK OF INDIA,match
+folded_50,0,No BANK line,unclear
+folded_50,90,No BANK line,unclear
+folded_50,180,No BANK line,unclear
+folded_50,270,No BANK line,unclear
+covered_50,0,No BANK line,unclear
+covered_50,90,No BANK line,unclear
+covered_50,180,No BANK line,unclear
+covered_50,270,BANK OL,different

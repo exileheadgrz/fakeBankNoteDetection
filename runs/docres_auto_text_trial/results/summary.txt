@@ -1,0 +1,50 @@
+folded_500_manual_case | Original | unclear | RESEREBAK OF INDIA
+folded_500_manual_case | crop4x | unclear | D RESENEBANK OF INDIA
+folded_500_manual_case | quad_rectified | unclear | ) RESEREBARK OF INDIA
+folded_500_manual_case | quad_clahe | unclear | ) RESEREBARK OF INDIA
+folded_500_manual_case | quad_light_normalized | unclear | ) RESEREBARK OF INDIA
+folded_500_false_alert | Original | different | REO SERVE BANK OF INDIA
+folded_500_false_alert | crop4x | different | SERVE BANK OF INDIA
+folded_500_false_alert | quad_rectified | different | 7500 SERVE BANK OF INDIA
+folded_500_false_alert | quad_clahe | different | *7500 SERVE BANK OF INDIA
+folded_500_false_alert | quad_light_normalized | different | 7500 SERVE BANK OF INDIA
+children_100 | Original | different | CHILDREN BANK OF INDIA
+children_100 | crop4x | different | CHILDREN BANK OF INDIA
+children_100 | quad_rectified | different | CHILDREN BANK OF INDIA
+children_100 | quad_clahe | different | CHILDREN BANK OF INDIA
+children_100 | quad_light_normalized | different | CHILDREN BANK OF INDIA
+child_500 | Original | different | EN BANK OF INDI
+child_500 | crop4x | different | BANK OF INDE
+child_500 | quad_rectified | different | V BANK OF IND
+child_500 | quad_clahe | different | EN BANK OF INDI
+child_500 | quad_light_normalized | different | EN BANK OF IND
+children_2000 | Original | different | CHILDREN BANK OF
+children_2000 | crop4x | different | CHILDREN BANK OF
+children_2000 | quad_rectified | different | ) CHILDREN BANK OF IN
+children_2000 | quad_clahe | different | CHILDREN BANK OF IS
+children_2000 | quad_light_normalized | different | ) CHILDREN BANK OF
+folded_500_manual_case | DocRes dewarping | unclear | RESEN
+folded_500_manual_case | DocRes deshadowing | unclear | RESENEBAK OF INDIA
+folded_500_false_alert | DocRes dewarping | different | #SERVE BANK OF INDIA
+folded_500_false_alert | DocRes deshadowing | different | FEM ASERVE BANK OF INDIA
+children_100 | DocRes dewarping | unclear | (No issuer line recognized)
+children_100 | DocRes deshadowing | unclear | (No issuer line recognized)
+child_500 | DocRes dewarping | different | EN BANK OF INDI
+child_500 | DocRes deshadowing | unclear | (No issuer line recognized)
+children_2000 | DocRes dewarping | different | CHILDREN BANK OF INDIA
+children_2000 | DocRes deshadowing | different | CHILDREN BANK O
+folded_500_manual_case | quad_white_margin | unclear | RESENEBANK OF INDIA
+folded_500_manual_case | quad_width2_white_margin | different | RESENE BANK OF INDLA
+folded_500_manual_case | crop_width2_white_margin | unclear | RESENE:
+folded_500_false_alert | quad_white_margin | different | SERVE BANK OF INDIA
+folded_500_false_alert | quad_width2_white_margin | different | @SERVE BANK OF INDIA
+folded_500_false_alert | crop_width2_white_margin | different | 7500 SERVE BANK OF INDIA
+children_100 | quad_white_margin | different | CHILDREN BANK OF INDIA
+children_100 | quad_width2_white_margin | different | CHILDREN BANK
+children_100 | crop_width2_white_margin | different | EN BANK / OF INDIA
+child_500 | quad_white_margin | different | BANK OF INDI
+child_500 | quad_width2_white_margin | unclear | (No issuer line recognized)
+child_500 | crop_width2_white_margin | unclear | (No issuer line recognized)
+children_2000 | quad_white_margin | different | CHILDREN BANK OF IN
+children_2000 | quad_width2_white_margin | different | N BANK OF
+children_2000 | crop_width2_white_margin | unclear | (No issuer line recognized)

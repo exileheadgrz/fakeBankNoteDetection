@@ -1,0 +1,10 @@
+Loaded original.png at size='1048x594' --> resized='1048x594'
+  got 17 spans with 65 points.
+  initial objective is 0.008466405828149027
+  optimizing 90 parameters...
+  optimization (Powell) took 0.23s, 14597 evals
+  final objective is 0.004232
+  got page dims 1.7022598376221203 x 1.093148528523812
+  output will be 528x336
+  wrote /private/tmp/banknote_doctr_trial/results/children_100/page_dewarp/original_params.json
+OUTPUT: /private/tmp/banknote_doctr_trial/results/children_100/page_dewarp/original_thresh.png

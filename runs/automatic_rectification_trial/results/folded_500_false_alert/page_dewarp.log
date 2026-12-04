@@ -1,0 +1,10 @@
+Loaded original.png at size='640x480' --> resized='640x480'
+  got 12 spans with 32 points.
+  initial objective is 0.004795730234958414
+  optimizing 52 parameters...
+  optimization (Powell) took 0.59s, 41507 evals
+  final objective is 0.000603
+  got page dims 2.8201603490915352 x 2.0939397385944205
+  output will be 704x512
+  wrote /private/tmp/banknote_doctr_trial/results/folded_500_false_alert/page_dewarp/original_params.json
+OUTPUT: /private/tmp/banknote_doctr_trial/results/folded_500_false_alert/page_dewarp/original_thresh.png

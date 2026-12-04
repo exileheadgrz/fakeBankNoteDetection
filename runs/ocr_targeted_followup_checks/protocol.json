@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-04",
+  "scope": "Exploratory follow-up on previously inspected images; no classifier training or blind evaluation.",
+  "displayed_method": "Full RGB image enlarged by factor 2 using cv2.INTER_CUBIC; unchanged English Apple Vision OCR.",
+  "inputs": [
+    {
+      "path": "runs/ocr_crop_examples/failure_2000.png",
+      "sha256": "1a0f7512038309ab02228e3503487bb7da86efc192e9ba76975d656bf5b101de"
+    },
+    {
+      "path": "runs/ocr_reading_examples/small_blurred.png",
+      "sha256": "a9284ef01204e0d43acbf64d6fcc3b72be34bc087cd2cefe1f54b09bba95065b"
+    }
+  ],
+  "selection": "The method and displayed success were selected after the probes below. Ordinary 2x alone matched the success of 4x and unsharp masking.",
+  "group_trials": "group_trials.json: BANK anchor, normalized-height 64, collinear boxes within 0.6 heights vertically, size 0.4-1.8 heights, angle <=20 degrees, gap <=2 heights; fixed 32-pixel context; no word replacement.",
+  "blur_trials": "blur_trials.json: full-image 4x, unsharp (1.5 original - 0.5 Gaussian sigma 1), Otsu and adaptive Gaussian threshold (block 31, C=8).",
+  "rotation_trials": "rotation_trials.json: original, full 2x/4x, full-frame angle estimated from the largest detected BANK quadrilateral, rotation plus 2x.",
+  "shadow_trials": "shadow_trials.json: automatically grouped text strip; Gaussian division (sigma 15, scale 200), morphological-closing division (ellipse 31, scale 255), and Otsu after division.",
+  "result": "failure_2000.png: full 2x recovers CHILDREN BANK OF INDIA; tiny blurred and tilted examples remain incomplete; no new review alert established.",
+  "occlusion": "No hidden-text reconstruction attempted or claimed. Another unobstructed image is needed.",
+  "assets": "Probe records retain OCR readings. Intermediate probe images and temporary trial Python scripts are not runtime dependencies of the notebook."
+}

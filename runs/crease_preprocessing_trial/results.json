@@ -1,0 +1,390 @@
+{
+  "image": "issuer_review_images/fc12003d047f5143.jpg",
+  "scope": "Selected example with manual text boundaries; exploratory preprocessing, no automatic relabeling.",
+  "polygon": [
+    [
+      177,
+      113
+    ],
+    [
+      185,
+      109
+    ],
+    [
+      196,
+      105
+    ],
+    [
+      230,
+      99
+    ],
+    [
+      270,
+      93
+    ],
+    [
+      310,
+      85
+    ],
+    [
+      345,
+      79
+    ],
+    [
+      374,
+      77
+    ],
+    [
+      374,
+      101
+    ],
+    [
+      345,
+      103
+    ],
+    [
+      310,
+      109
+    ],
+    [
+      270,
+      116
+    ],
+    [
+      230,
+      122
+    ],
+    [
+      196,
+      126
+    ],
+    [
+      185,
+      132
+    ],
+    [
+      177,
+      137
+    ]
+  ],
+  "readings": {
+    "Original": [
+      [
+        "REO SERVE BANK OF INDIA",
+        1.0,
+        [
+          158.51464461688448,
+          80.77288482121611,
+          377.8758506715719,
+          156.0777325385013
+        ]
+      ],
+      [
+        "TESRES 7400",
+        0.5,
+        [
+          387.9367702531988,
+          109.74029723230879,
+          502.06322746755427,
+          138.25970259729897
+        ]
+      ],
+      [
+        "THA Tri đ ch",
+        0.30000001192092896,
+        [
+          173.17647214248467,
+          344.1176473181501,
+          247.64705319717217,
+          382.58823218753486
+        ]
+      ],
+      [
+        "NA 7500",
+        0.30000001192092896,
+        [
+          403.8378338761029,
+          295.51351374218893,
+          537.9459423966107,
+          347.18918818066544
+        ]
+      ]
+    ],
+    "Tight crop": [
+      [
+        "SERVE BANK OF INDIA",
+        1.0,
+        [
+          47.8800132641843,
+          37.34945437183197,
+          599.3599937329343,
+          170.38199921880022
+        ]
+      ]
+    ],
+    "Polygon mask": [
+      [
+        "WA SERVE BANK OF INDIA",
+        1.0,
+        [
+          5.941509575142277,
+          39.95418118104962,
+          602.5640681688923,
+          200.31547421083476
+        ]
+      ]
+    ],
+    "Curved strip": [
+      [
+        "SERVE BANK OF INDIA",
+        1.0,
+        [
+          51.49004753779138,
+          30.799998450925344,
+          592.5842247838851,
+          92.89093701904058
+        ]
+      ],
+      [
+        "vv",
+        0.30000001192092896,
+        [
+          17.999996413874157,
+          55.99999607101702,
+          50.00000404326868,
+          92.00000370041155
+        ]
+      ]
+    ],
+    "Crop gray": [
+      [
+        "SERVE BANK OF INDIA",
+        1.0,
+        [
+          45.10685903980493,
+          37.61797929246529,
+          600.5224474187112,
+          172.70824394228995
+        ]
+      ]
+    ],
+    "Crop shadow-normalized": [
+      [
+        "SERVE BANK OF INDIA",
+        1.0,
+        [
+          39.031916243319756,
+          38.05609468572149,
+          601.6348215167573,
+          173.5779973942953
+        ]
+      ]
+    ],
+    "Crop adaptive-binary": [
+      [
+        "M SERVE BANK OF INDIA",
+        1.0,
+        [
+          -1.2060905587636626,
+          26.625037027619868,
+          611.5540412771738,
+          208.22920489649414
+        ]
+      ],
+      [
+        "7",
+        0.5,
+        [
+          319.99999992,
+          169.2272725480909,
+          335.99999992,
+          187.14545436627273
+        ]
+      ]
+    ],
+    "Crop mild-sharpen": [
+      [
+        "SERVE BANK OF INDIA",
+        1.0,
+        [
+          40.96000266446305,
+          37.628186767753334,
+          601.6399953402442,
+          173.6072685631857
+        ]
+      ]
+    ],
+    "Strip gray": [
+      [
+        "M SERVE BANK OF INDIA",
+        1.0,
+        [
+          15.999996387500062,
+          32.00000025,
+          593.9999963875,
+          92.00000025
+        ]
+      ]
+    ],
+    "Strip shadow-normalized": [
+      [
+        "M SERVE BANK OF INDIA",
+        1.0,
+        [
+          15.99999710000003,
+          29.99999955714287,
+          597.9999971,
+          91.99999955714287
+        ]
+      ]
+    ],
+    "Strip adaptive-binary": [
+      [
+        "MA SERVE BANK OF INDIA",
+        1.0,
+        [
+          11.503837298311964,
+          24.60249930392085,
+          598.312431048312,
+          96.15784293185055
+        ]
+      ]
+    ],
+    "Strip mild-sharpen": [
+      [
+        "A SERVE BANK OF INDIA",
+        1.0,
+        [
+          13.999997711111178,
+          29.999999644444443,
+          597.9999977111112,
+          93.99999964444444
+        ]
+      ]
+    ],
+    "Strip prefix 2x": [
+      [
+        "•SERVE BANK OF INDIA",
+        1.0,
+        [
+          95.86285310577557,
+          32.00000014285714,
+          661.0542816772041,
+          88.00000014285715
+        ]
+      ]
+    ],
+    "Strip prefix 3x": [
+      [
+        "An. RESERVE BANK OF INDIA",
+        1.0,
+        [
+          22.400013870546957,
+          31.764707005231784,
+          732.7999772494531,
+          92.11764661094467
+        ]
+      ]
+    ]
+  },
+  "table": [
+    {
+      "Input": "Original",
+      "Raw OCR": "REO SERVE BANK OF INDIA | TESRES 7400 | THA Tri đ ch | NA 7500",
+      "Issuer reading": "REO SERVE BANK OF INDIA",
+      "Confidence": 1.0,
+      "Issuer status": "different"
+    },
+    {
+      "Input": "Tight crop",
+      "Raw OCR": "SERVE BANK OF INDIA",
+      "Issuer reading": "SERVE BANK OF INDIA",
+      "Confidence": 1.0,
+      "Issuer status": "different"
+    },
+    {
+      "Input": "Polygon mask",
+      "Raw OCR": "WA SERVE BANK OF INDIA",
+      "Issuer reading": "WA SERVE BANK OF INDIA",
+      "Confidence": 1.0,
+      "Issuer status": "different"
+    },
+    {
+      "Input": "Curved strip",
+      "Raw OCR": "SERVE BANK OF INDIA | vv",
+      "Issuer reading": "SERVE BANK OF INDIA",
+      "Confidence": 1.0,
+      "Issuer status": "different"
+    },
+    {
+      "Input": "Crop gray",
+      "Raw OCR": "SERVE BANK OF INDIA",
+      "Issuer reading": "SERVE BANK OF INDIA",
+      "Confidence": 1.0,
+      "Issuer status": "different"
+    },
+    {
+      "Input": "Crop shadow-normalized",
+      "Raw OCR": "SERVE BANK OF INDIA",
+      "Issuer reading": "SERVE BANK OF INDIA",
+      "Confidence": 1.0,
+      "Issuer status": "different"
+    },
+    {
+      "Input": "Crop adaptive-binary",
+      "Raw OCR": "M SERVE BANK OF INDIA | 7",
+      "Issuer reading": "M SERVE BANK OF INDIA",
+      "Confidence": 1.0,
+      "Issuer status": "different"
+    },
+    {
+      "Input": "Crop mild-sharpen",
+      "Raw OCR": "SERVE BANK OF INDIA",
+      "Issuer reading": "SERVE BANK OF INDIA",
+      "Confidence": 1.0,
+      "Issuer status": "different"
+    },
+    {
+      "Input": "Strip gray",
+      "Raw OCR": "M SERVE BANK OF INDIA",
+      "Issuer reading": "M SERVE BANK OF INDIA",
+      "Confidence": 1.0,
+      "Issuer status": "different"
+    },
+    {
+      "Input": "Strip shadow-normalized",
+      "Raw OCR": "M SERVE BANK OF INDIA",
+      "Issuer reading": "M SERVE BANK OF INDIA",
+      "Confidence": 1.0,
+      "Issuer status": "different"
+    },
+    {
+      "Input": "Strip adaptive-binary",
+      "Raw OCR": "MA SERVE BANK OF INDIA",
+      "Issuer reading": "MA SERVE BANK OF INDIA",
+      "Confidence": 1.0,
+      "Issuer status": "different"
+    },
+    {
+      "Input": "Strip mild-sharpen",
+      "Raw OCR": "A SERVE BANK OF INDIA",
+      "Issuer reading": "A SERVE BANK OF INDIA",
+      "Confidence": 1.0,
+      "Issuer status": "different"
+    },
+    {
+      "Input": "Strip prefix 2x",
+      "Raw OCR": "•SERVE BANK OF INDIA",
+      "Issuer reading": "•SERVE BANK OF INDIA",
+      "Confidence": 1.0,
+      "Issuer status": "different"
+    },
+    {
+      "Input": "Strip prefix 3x",
+      "Raw OCR": "An. RESERVE BANK OF INDIA",
+      "Issuer reading": "An. RESERVE BANK OF INDIA",
+      "Confidence": 1.0,
+      "Issuer status": "unclear"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "scope": "Five previously seen, purposively selected cases. Not an unseen benchmark.",
+  "method": "Official DocTr segmentation and GeoTr pretrained models, geometry only.",
+  "selection": "Roster fixed before this DocTr run; no manual crop or fold coordinates.",
+  "settings": "Official 288x288 input; mask>0.5; default backward-map scaling, smoothing and bilinear sampling.",
+  "ocr": "ocrmac Apple Vision accurate en-US; unchanged issuer rule from notebook 11.1.",
+  "evaluation": "Compare raw text and issuer status. A match does not authenticate a note.",
+  "cases": [
+    {
+      "image_id": "folded_500_manual_case",
+      "source": "runs/crease_recovery_example/folded_500.jpg",
+      "reason": "Previously selected fold example; manual rectification worked.",
+      "sha256": "414db5f184a00e2dd643f20332039ff1b9f96bab9fc2600cb5ce04a82948d105"
+    },
+    {
+      "image_id": "folded_500_false_alert",
+      "source": "issuer_review_images/fc12003d047f5143.jpg",
+      "reason": "Previous OCR false referral; earlier correction attempts failed.",
+      "sha256": "fc12003d047f51430e63553abe5f75cb6b7cca39ff6de463b5dbc08db8bcaf9c"
+    },
+    {
+      "image_id": "children_100",
+      "source": "classification_images/test/fake money/100_4b6f91bfcd036823.png",
+      "reason": "Visible CHILDREN BANK OF INDIA; EfficientNet missed case.",
+      "sha256": "4b6f91bfcd036823999f94847002c0a83f52b9afc626ae4ce376a8b183b24ad8"
+    },
+    {
+      "image_id": "child_500",
+      "source": "runs/gpt_archive_blind/images/image_0028.jpg",
+      "reason": "Visible CHILD BANK OF INDIA; previously recorded GPT missed case.",
+      "sha256": "d48879a66903a02e693d8ceeedd497ae150a24ddc980e53e61fce2709c4bfc14"
+    },
+    {
+      "image_id": "children_2000",
+      "source": "issuer_review_images/f26373c6bbd1d7b8.png",
+      "reason": "Previous OCR reads CHILDREN BANK OF; added to the review queue.",
+      "sha256": "f26373c6bbd1d7b8f6f7ee1600ede98bfe26845a4a1696cdbac8f6619ad957a9"
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+file,method,folder_label,Prediction,P(Real),Issuer,OCR line,Review,boxes,angle,OCR calls
+c063cc0b1164968a.jpg,Original,fake,Fake Money,0.0365798138082027,different,EN BANK OF INDUL,False,0,0.0,1
+c063cc0b1164968a.jpg,Crop only,fake,Fake Money,0.0365798138082027,different,BANK OF INDU,False,1,0.0,2
+c063cc0b1164968a.jpg,Grouped crop,fake,Fake Money,0.0365798138082027,different,BANK OF INDU,False,1,0.0,2
+c063cc0b1164968a.jpg,CV reread,fake,Fake Money,0.0365798138082027,different,BANK OF INDU,False,1,0.0,2
+37a1ec452c4c9b85.jpg,Original,real,Real Money,0.5084401369094849,unclear,,False,0,0.0,1
+37a1ec452c4c9b85.jpg,Crop only,real,Real Money,0.5084401369094849,unclear,,False,0,0.0,1
+37a1ec452c4c9b85.jpg,Grouped crop,real,Real Money,0.5084401369094849,unclear,,False,0,0.0,1
+37a1ec452c4c9b85.jpg,CV reread,real,Real Money,0.5084401369094849,unclear,,False,0,0.0,1
+f522e4b54fe2c415.jpg,Original,fake,Fake Money,0.2186365872621536,unclear,,False,0,0.0,1
+f522e4b54fe2c415.jpg,Crop only,fake,Fake Money,0.2186365872621536,unclear,,False,0,0.0,1
+f522e4b54fe2c415.jpg,Grouped crop,fake,Fake Money,0.2186365872621536,unclear,,False,0,0.0,1
+f522e4b54fe2c415.jpg,CV reread,fake,Fake Money,0.2186365872621536,unclear,,False,0,0.0,1
+7d7005ae49b032ad.jpg,Original,real,Fake Money,0.184211328625679,unclear,$500 RESERVE BANK OF INDIA FIVE HUNDRED RUPEES,False,0,0.0,1
+7d7005ae49b032ad.jpg,Crop only,real,Fake Money,0.184211328625679,unclear,RESERVE BANK OF INDIA FIVE HUNDRED RUPEES,False,1,0.0,2
+7d7005ae49b032ad.jpg,Grouped crop,real,Fake Money,0.184211328625679,unclear,RESERVE BANK OF INDIA FIVE HUNDRED RUPEES,False,1,0.0,2
+7d7005ae49b032ad.jpg,CV reread,real,Fake Money,0.184211328625679,unclear,RESERVE BANK OF INDIA FIVE HUNDRED RUPEES,False,1,0.0,2
+59dd2c06f262cb96.png,Original,fake,Fake Money,0.1279760152101516,different,CHILDREN BANK OF INDIA,False,0,0.0,1
+59dd2c06f262cb96.png,Crop only,fake,Fake Money,0.1279760152101516,different,CHILDREN BANK OF INDIA,False,1,0.0,2
+59dd2c06f262cb96.png,Grouped crop,fake,Fake Money,0.1279760152101516,different,CHILDREN BANK OF INDIA,False,1,0.0,2
+59dd2c06f262cb96.png,CV reread,fake,Fake Money,0.1279760152101516,different,CHILDREN BANK OF INDIA,False,1,0.0,2
+fc12003d047f5143.jpg,Original,real,Real Money,0.8376299142837524,different,REO SERVE BANK OF INDIA,True,0,0.0,1
+fc12003d047f5143.jpg,Crop only,real,Real Money,0.8376299142837524,different,7500 RSERVE BANK OF INDIA,True,1,0.0,2
+fc12003d047f5143.jpg,Grouped crop,real,Real Money,0.8376299142837524,different,SERVE BANK OF INDIA,True,2,0.0,2
+fc12003d047f5143.jpg,CV reread,real,Real Money,0.8376299142837524,different,SERVE BANK OF INDIA,True,2,1.7848434448242188,2
+7feb7b8e95b46b02.jpg,Original,fake,Fake Money,0.0828797072172164,different,"TEN BANK OF INDIA,",False,0,0.0,1
+7feb7b8e95b46b02.jpg,Crop only,fake,Fake Money,0.0828797072172164,different,EN BANK OF INDIA,False,1,0.0,2
+7feb7b8e95b46b02.jpg,Grouped crop,fake,Fake Money,0.0828797072172164,different,EN BANK OF INDIA,False,2,0.0,2
+7feb7b8e95b46b02.jpg,CV reread,fake,Fake Money,0.0828797072172164,different,EN BANK OF INDIA,False,2,63.53968811035156,2
+0c7eef8fc7db9614.jpg,Original,real,Real Money,0.8134819269180298,unclear,,False,0,0.0,1
+0c7eef8fc7db9614.jpg,Crop only,real,Real Money,0.8134819269180298,unclear,,False,0,0.0,1
+0c7eef8fc7db9614.jpg,Grouped crop,real,Real Money,0.8134819269180298,unclear,,False,0,0.0,1
+0c7eef8fc7db9614.jpg,CV reread,real,Real Money,0.8134819269180298,unclear,,False,0,0.0,1
+63a2a56bbe43ec6d.jpg,Original,fake,Fake Money,0.1308720260858535,unclear,,False,0,0.0,1
+63a2a56bbe43ec6d.jpg,Crop only,fake,Fake Money,0.1308720260858535,unclear,,False,0,0.0,1
+63a2a56bbe43ec6d.jpg,Grouped crop,fake,Fake Money,0.1308720260858535,unclear,,False,0,0.0,1
+63a2a56bbe43ec6d.jpg,CV reread,fake,Fake Money,0.1308720260858535,unclear,,False,0,0.0,1
+2408dbf15f6afc72.jpg,Original,real,Fake Money,0.1133352741599083,unclear,,False,0,0.0,1
+2408dbf15f6afc72.jpg,Crop only,real,Fake Money,0.1133352741599083,unclear,,False,0,0.0,1
+2408dbf15f6afc72.jpg,Grouped crop,real,Fake Money,0.1133352741599083,unclear,,False,0,0.0,1
+2408dbf15f6afc72.jpg,CV reread,real,Fake Money,0.1133352741599083,unclear,,False,0,0.0,1
+3b04cc60fbf9dca4.jpg,Original,fake,Fake Money,0.3524080812931061,different,REN BANK OF INDU,False,0,0.0,1
+3b04cc60fbf9dca4.jpg,Crop only,fake,Fake Money,0.3524080812931061,different,"ILDREN BANK OF INDIA,",False,1,0.0,2
+3b04cc60fbf9dca4.jpg,Grouped crop,fake,Fake Money,0.3524080812931061,different,"ILDREN BANK OF INDIA,",False,1,0.0,2
+3b04cc60fbf9dca4.jpg,CV reread,fake,Fake Money,0.3524080812931061,different,"ILDREN BANK OF INDIA,",False,1,0.0,2
+21bff17ba215cd8f.jpg,Original,real,Real Money,0.6249208450317383,unclear,,False,0,0.0,1
+21bff17ba215cd8f.jpg,Crop only,real,Real Money,0.6249208450317383,unclear,,False,0,0.0,1
+21bff17ba215cd8f.jpg,Grouped crop,real,Real Money,0.6249208450317383,unclear,,False,0,0.0,1
+21bff17ba215cd8f.jpg,CV reread,real,Real Money,0.6249208450317383,unclear,,False,0,0.0,1
+ff3e3d1fb2b9e52c.jpg,Original,fake,Fake Money,0.0680413469672203,unclear,,False,0,0.0,1
+ff3e3d1fb2b9e52c.jpg,Crop only,fake,Fake Money,0.0680413469672203,unclear,,False,0,0.0,1
+ff3e3d1fb2b9e52c.jpg,Grouped crop,fake,Fake Money,0.0680413469672203,unclear,,False,0,0.0,1
+ff3e3d1fb2b9e52c.jpg,CV reread,fake,Fake Money,0.0680413469672203,unclear,,False,0,0.0,1
+71dc1711d0e63fa5.jpg,Original,real,Real Money,0.7946728467941284,match,RESERVE BANK OF INDIA,False,0,0.0,1
+71dc1711d0e63fa5.jpg,Crop only,real,Real Money,0.7946728467941284,match,RESERVE BANK OF INDIA,False,1,0.0,2
+71dc1711d0e63fa5.jpg,Grouped crop,real,Real Money,0.7946728467941284,match,RESERVE BANK OF INDIA,False,1,0.0,2
+71dc1711d0e63fa5.jpg,CV reread,real,Real Money,0.7946728467941284,match,RESERVE BANK OF INDIA,False,1,0.0,2
+142aea881ab37575.jpg,Original,fake,Fake Money,0.0407274775207042,unclear,,False,0,0.0,1
+142aea881ab37575.jpg,Crop only,fake,Fake Money,0.0407274775207042,unclear,,False,0,0.0,1
+142aea881ab37575.jpg,Grouped crop,fake,Fake Money,0.0407274775207042,unclear,,False,0,0.0,1
+142aea881ab37575.jpg,CV reread,fake,Fake Money,0.0407274775207042,unclear,,False,0,0.0,1
+22fae0358c073985.jpg,Original,real,Real Money,0.924507975578308,unclear,,False,0,0.0,1
+22fae0358c073985.jpg,Crop only,real,Real Money,0.924507975578308,unclear,,False,0,0.0,1
+22fae0358c073985.jpg,Grouped crop,real,Real Money,0.924507975578308,unclear,,False,0,0.0,1
+22fae0358c073985.jpg,CV reread,real,Real Money,0.924507975578308,unclear,,False,0,0.0,1
+42bdcadfb8170a92.jpg,Original,fake,Fake Money,0.1148729398846626,different,EN BANK OF INDE,False,0,0.0,1
+42bdcadfb8170a92.jpg,Crop only,fake,Fake Money,0.1148729398846626,different,REN BANK OF INDU,False,1,0.0,2
+42bdcadfb8170a92.jpg,Grouped crop,fake,Fake Money,0.1148729398846626,different,CHILDREN BANK OF INDIA,False,3,0.0,2
+42bdcadfb8170a92.jpg,CV reread,fake,Fake Money,0.1148729398846626,different,CHILDREN BANK OF INDE,False,3,86.68777465820312,2
+e08e9c7b65cb2989.jpg,Original,real,Real Money,0.9593774080276488,unclear,,False,0,0.0,1
+e08e9c7b65cb2989.jpg,Crop only,real,Real Money,0.9593774080276488,unclear,,False,0,0.0,1
+e08e9c7b65cb2989.jpg,Grouped crop,real,Real Money,0.9593774080276488,unclear,,False,0,0.0,1
+e08e9c7b65cb2989.jpg,CV reread,real,Real Money,0.9593774080276488,unclear,,False,0,0.0,1
+11fcd4bb70814a9b.jpg,Original,fake,Fake Money,0.1482526510953903,different,EN BANK OF INDIA,False,0,0.0,1
+11fcd4bb70814a9b.jpg,Crop only,fake,Fake Money,0.1482526510953903,different,REN BANK OF INDIA,False,1,0.0,2
+11fcd4bb70814a9b.jpg,Grouped crop,fake,Fake Money,0.1482526510953903,different,CHILDREN BANK OF INDIA,False,2,0.0,2
+11fcd4bb70814a9b.jpg,CV reread,fake,Fake Money,0.1482526510953903,different,CHILDREN BANK OF INDIA,False,2,77.2979736328125,2
+aae8a9a908d5fb19.jpg,Original,real,Real Money,0.5856408476829529,unclear,,False,0,0.0,1
+aae8a9a908d5fb19.jpg,Crop only,real,Real Money,0.5856408476829529,unclear,,False,0,0.0,1
+aae8a9a908d5fb19.jpg,Grouped crop,real,Real Money,0.5856408476829529,unclear,,False,0,0.0,1
+aae8a9a908d5fb19.jpg,CV reread,real,Real Money,0.5856408476829529,unclear,,False,0,0.0,1
+d886c8a044614dc0.jpg,Original,fake,Fake Money,0.0300051644444465,different,500 CHILDREN BANK OF IN,False,0,0.0,1
+d886c8a044614dc0.jpg,Crop only,fake,Fake Money,0.0300051644444465,different,REN BANK OF INDO,False,1,0.0,2
+d886c8a044614dc0.jpg,Grouped crop,fake,Fake Money,0.0300051644444465,different,LEN BANK OF INDIA,False,2,0.0,2
+d886c8a044614dc0.jpg,CV reread,fake,Fake Money,0.0300051644444465,different,500 CHILDREN BANK OF INDIR,False,2,-77.8464584350586,2
+167fda6c6a73405e.jpg,Original,real,Real Money,0.9415957927703856,match,RESERVE BANK OF INDIA,False,0,0.0,1
+167fda6c6a73405e.jpg,Crop only,real,Real Money,0.9415957927703856,match,RESERVE BANK OF INDIA,False,1,0.0,2
+167fda6c6a73405e.jpg,Grouped crop,real,Real Money,0.9415957927703856,match,RESERVE BANK OF INDIA,False,1,0.0,2
+167fda6c6a73405e.jpg,CV reread,real,Real Money,0.9415957927703856,match,RESERVE BANK OF INDIA,False,1,0.0,2
+b4d7c40fac8c1441.jpg,Original,fake,Fake Money,0.41871178150177,different,REN BANK OF INDI,False,0,0.0,1
+b4d7c40fac8c1441.jpg,Crop only,fake,Fake Money,0.41871178150177,different,REN BANK OF IND,False,1,0.0,2
+b4d7c40fac8c1441.jpg,Grouped crop,fake,Fake Money,0.41871178150177,different,EN BANK OF IND,False,2,0.0,2
+b4d7c40fac8c1441.jpg,CV reread,fake,Fake Money,0.41871178150177,different,EN BANK OF IND,False,2,0.0,2
+4596d69b53f81909.jpg,Original,real,Real Money,0.8377531170845032,unclear,,False,0,0.0,1
+4596d69b53f81909.jpg,Crop only,real,Real Money,0.8377531170845032,unclear,,False,0,0.0,1
+4596d69b53f81909.jpg,Grouped crop,real,Real Money,0.8377531170845032,unclear,,False,0,0.0,1
+4596d69b53f81909.jpg,CV reread,real,Real Money,0.8377531170845032,unclear,,False,0,0.0,1
+a9284ef01204e0d4.png,Original,fake,Fake Money,0.1774842590093612,unclear,,False,0,0.0,1
+a9284ef01204e0d4.png,Crop only,fake,Fake Money,0.1774842590093612,unclear,,False,0,0.0,1
+a9284ef01204e0d4.png,Grouped crop,fake,Fake Money,0.1774842590093612,unclear,,False,0,0.0,1
+a9284ef01204e0d4.png,CV reread,fake,Fake Money,0.1774842590093612,unclear,,False,0,0.0,1
+b94f8d09e3a6a685.jpg,Original,real,Real Money,0.6546878218650818,unclear,RESERVE BANK,False,0,0.0,1
+b94f8d09e3a6a685.jpg,Crop only,real,Real Money,0.6546878218650818,unclear,RESERVE BANK,False,1,0.0,2
+b94f8d09e3a6a685.jpg,Grouped crop,real,Real Money,0.6546878218650818,unclear,RESERVE BANK,False,1,0.0,2
+b94f8d09e3a6a685.jpg,CV reread,real,Real Money,0.6546878218650818,unclear,RESERVE BANK,False,1,0.0,2
+91571e1956b3a85c.png,Original,fake,Fake Money,0.0799323767423629,different,CHILDREN BANK OF INDIA,False,0,0.0,1
+91571e1956b3a85c.png,Crop only,fake,Fake Money,0.0799323767423629,different,CHILDREN BANK OF INDIA,False,1,0.0,2
+91571e1956b3a85c.png,Grouped crop,fake,Fake Money,0.0799323767423629,different,CHILDREN BANK OF INDIA,False,1,0.0,2
+91571e1956b3a85c.png,CV reread,fake,Fake Money,0.0799323767423629,different,CHILDREN BANK OF INDIA,False,1,0.0,2
+a408142ac5a66413.jpg,Original,real,Real Money,0.6470486521720886,match,RESERVE BANK OF INDIA,False,0,0.0,1
+a408142ac5a66413.jpg,Crop only,real,Real Money,0.6470486521720886,match,RESERVE BANK OF INDIA,False,1,0.0,2
+a408142ac5a66413.jpg,Grouped crop,real,Real Money,0.6470486521720886,match,RESERVE BANK OF INDIA,False,1,0.0,2
+a408142ac5a66413.jpg,CV reread,real,Real Money,0.6470486521720886,match,RESERVE BANK OF INDIA,False,1,0.0,2
+bf3db6c7a629c001.png,Original,fake,Fake Money,0.0321339815855026,different,CHILDREN BANK OF INDIA,False,0,0.0,1
+bf3db6c7a629c001.png,Crop only,fake,Fake Money,0.0321339815855026,different,CHILDREN BANK OF INDIA,False,1,0.0,2
+bf3db6c7a629c001.png,Grouped crop,fake,Fake Money,0.0321339815855026,different,CHILDREN BANK OF INDIA,False,1,0.0,2
+bf3db6c7a629c001.png,CV reread,fake,Fake Money,0.0321339815855026,different,CHILDREN BANK OF INDIA,False,1,0.0,2
+6fd2231e440d077d.jpg,Original,real,Real Money,0.9071868658065796,match,RESERVE BANK OF INDIA,False,0,0.0,1
+6fd2231e440d077d.jpg,Crop only,real,Real Money,0.9071868658065796,match,RESERVE BANK OF INDIA,False,1,0.0,2
+6fd2231e440d077d.jpg,Grouped crop,real,Real Money,0.9071868658065796,match,RESERVE BANK OF INDIA,False,1,0.0,2
+6fd2231e440d077d.jpg,CV reread,real,Real Money,0.9071868658065796,match,RESERVE BANK OF INDIA,False,1,0.0,2
+f26373c6bbd1d7b8.png,Original,fake,Real Money,0.7179651260375977,different,CHILDREN BANK OF,True,0,0.0,1
+f26373c6bbd1d7b8.png,Crop only,fake,Real Money,0.7179651260375977,different,CHILDREN BANK OF,True,1,0.0,2
+f26373c6bbd1d7b8.png,Grouped crop,fake,Real Money,0.7179651260375977,different,CHILDREN BANK OF,True,1,0.0,2
+f26373c6bbd1d7b8.png,CV reread,fake,Real Money,0.7179651260375977,different,CHILDREN BANK OF,True,1,0.0,2
+e2ad299a6af63845.jpg,Original,real,Real Money,0.9986905455589294,unclear,,False,0,0.0,1
+e2ad299a6af63845.jpg,Crop only,real,Real Money,0.9986905455589294,unclear,,False,0,0.0,1
+e2ad299a6af63845.jpg,Grouped crop,real,Real Money,0.9986905455589294,unclear,,False,0,0.0,1
+e2ad299a6af63845.jpg,CV reread,real,Real Money,0.9986905455589294,unclear,,False,0,0.0,1
+ba87ed02f503abb5.png,Original,fake,Not a Banknote,0.2323782444000244,unclear,,False,0,0.0,1
+ba87ed02f503abb5.png,Crop only,fake,Not a Banknote,0.2323782444000244,unclear,,False,0,0.0,1
+ba87ed02f503abb5.png,Grouped crop,fake,Not a Banknote,0.2323782444000244,unclear,,False,0,0.0,1
+ba87ed02f503abb5.png,CV reread,fake,Not a Banknote,0.2323782444000244,unclear,,False,0,0.0,1
+85c78eb54ab6dfdb.jpg,Original,real,Real Money,0.8243734836578369,unclear,,False,0,0.0,1
+85c78eb54ab6dfdb.jpg,Crop only,real,Real Money,0.8243734836578369,unclear,,False,0,0.0,1
+85c78eb54ab6dfdb.jpg,Grouped crop,real,Real Money,0.8243734836578369,unclear,,False,0,0.0,1
+85c78eb54ab6dfdb.jpg,CV reread,real,Real Money,0.8243734836578369,unclear,,False,0,0.0,1
+9ca5e6a9db306a41.png,Original,fake,Fake Money,0.3513088226318359,unclear,,False,0,0.0,1
+9ca5e6a9db306a41.png,Crop only,fake,Fake Money,0.3513088226318359,unclear,,False,0,0.0,1
+9ca5e6a9db306a41.png,Grouped crop,fake,Fake Money,0.3513088226318359,unclear,,False,0,0.0,1
+9ca5e6a9db306a41.png,CV reread,fake,Fake Money,0.3513088226318359,unclear,,False,0,0.0,1
+05ee907f83a8b3dd.jpg,Original,real,Fake Money,0.4948594570159912,unclear,,False,0,0.0,1
+05ee907f83a8b3dd.jpg,Crop only,real,Fake Money,0.4948594570159912,unclear,,False,0,0.0,1
+05ee907f83a8b3dd.jpg,Grouped crop,real,Fake Money,0.4948594570159912,unclear,,False,0,0.0,1
+05ee907f83a8b3dd.jpg,CV reread,real,Fake Money,0.4948594570159912,unclear,,False,0,0.0,1
+ff2988148537eb12.png,Original,fake,Real Money,0.5696914196014404,different,EN BANK OF INDIA,True,0,0.0,1
+ff2988148537eb12.png,Crop only,fake,Real Money,0.5696914196014404,different,REN BANK OF INDIA,True,1,0.0,2
+ff2988148537eb12.png,Grouped crop,fake,Real Money,0.5696914196014404,different,REN BANK OF INDIA,True,1,0.0,2
+ff2988148537eb12.png,CV reread,fake,Real Money,0.5696914196014404,different,REN BANK OF INDIA,True,1,0.0,2
+03e0ab0f08cca64a.jpg,Original,real,Real Money,0.8583132028579712,match,RESERVE BANK OF INDIA,False,0,0.0,1
+03e0ab0f08cca64a.jpg,Crop only,real,Real Money,0.8583132028579712,match,RESERVE BANK OF INDIA,False,1,0.0,2
+03e0ab0f08cca64a.jpg,Grouped crop,real,Real Money,0.8583132028579712,match,RESERVE BANK OF INDIA,False,2,0.0,2
+03e0ab0f08cca64a.jpg,CV reread,real,Real Money,0.8583132028579712,match,RESERVE BANK OF INDIA,False,2,2.9143600463867188,2
+b96c7328e2220f5f.png,Original,fake,Fake Money,0.0868507176637649,unclear,,False,0,0.0,1
+b96c7328e2220f5f.png,Crop only,fake,Fake Money,0.0868507176637649,unclear,,False,0,0.0,1
+b96c7328e2220f5f.png,Grouped crop,fake,Fake Money,0.0868507176637649,unclear,,False,0,0.0,1
+b96c7328e2220f5f.png,CV reread,fake,Fake Money,0.0868507176637649,unclear,,False,0,0.0,1
+aeff953904d74551.jpg,Original,real,Real Money,0.9772766828536988,different,RESCINE BANK OF,True,0,0.0,1
+aeff953904d74551.jpg,Crop only,real,Real Money,0.9772766828536988,unclear,RESERVE BANK OF,False,1,0.0,2
+aeff953904d74551.jpg,Grouped crop,real,Real Money,0.9772766828536988,unclear,RESERVE BANK OF,False,1,0.0,2
+aeff953904d74551.jpg,CV reread,real,Real Money,0.9772766828536988,unclear,RESERVE BANK OF,False,1,0.0,2
+009e002504f63efb.png,Original,fake,Fake Money,0.3875059485435486,different,CHILDREN BANK OF INDIA,False,0,0.0,1
+009e002504f63efb.png,Crop only,fake,Fake Money,0.3875059485435486,different,CHILDREN BANK OF INDIA,False,1,0.0,2
+009e002504f63efb.png,Grouped crop,fake,Fake Money,0.3875059485435486,different,CHILDREN BANK OF INDIA,False,1,0.0,2
+009e002504f63efb.png,CV reread,fake,Fake Money,0.3875059485435486,different,CHILDREN BANK OF INDIA,False,1,0.0,2
+705b357e7765ebd1.jpg,Original,real,Real Money,0.8603054881095886,match,RESERVE BANK OF INDIA,False,0,0.0,1
+705b357e7765ebd1.jpg,Crop only,real,Real Money,0.8603054881095886,match,RESERVE BANK OF INDIA,False,1,0.0,2
+705b357e7765ebd1.jpg,Grouped crop,real,Real Money,0.8603054881095886,match,RESERVE BANK OF INDIA,False,1,0.0,2
+705b357e7765ebd1.jpg,CV reread,real,Real Money,0.8603054881095886,match,RESERVE BANK OF INDIA,False,1,0.0,2
+c1cd80847e940843.png,Original,fake,Fake Money,0.4270605742931366,different,CHILDRE I BANK OF INDIA,False,0,0.0,1
+c1cd80847e940843.png,Crop only,fake,Fake Money,0.4270605742931366,different,CHILDRE I BANK OF INDIA,False,1,0.0,2
+c1cd80847e940843.png,Grouped crop,fake,Fake Money,0.4270605742931366,different,CHILDRE I BANK OF INDIA,False,1,0.0,2
+c1cd80847e940843.png,CV reread,fake,Fake Money,0.4270605742931366,different,CHILDRE I BANK OF INDIA,False,1,0.0,2
+efe7f7e9a5f15dc6.jpg,Original,real,Real Money,0.8073928952217102,match,RESERVE BANK OF INDIA,False,0,0.0,1
+efe7f7e9a5f15dc6.jpg,Crop only,real,Real Money,0.8073928952217102,match,RESERVE BANK OF INDIA,False,1,0.0,2
+efe7f7e9a5f15dc6.jpg,Grouped crop,real,Real Money,0.8073928952217102,match,RESERVE BANK OF INDIA,False,2,0.0,2
+efe7f7e9a5f15dc6.jpg,CV reread,real,Real Money,0.8073928952217102,match,RESERVE BANK OF INDIA,False,2,5.1673431396484375,2
+2c41305ceb52c056.png,Original,fake,Fake Money,0.1207839176058769,different,CHILDREN BANK OF INDIA,False,0,0.0,1
+2c41305ceb52c056.png,Crop only,fake,Fake Money,0.1207839176058769,unclear,,False,1,0.0,2
+2c41305ceb52c056.png,Grouped crop,fake,Fake Money,0.1207839176058769,unclear,,False,1,0.0,2
+2c41305ceb52c056.png,CV reread,fake,Fake Money,0.1207839176058769,unclear,,False,1,0.0,2
+642547ae341ecc8e.jpg,Original,real,Fake Money,0.2759527266025543,unclear,,False,0,0.0,1
+642547ae341ecc8e.jpg,Crop only,real,Fake Money,0.2759527266025543,unclear,,False,0,0.0,1
+642547ae341ecc8e.jpg,Grouped crop,real,Fake Money,0.2759527266025543,unclear,,False,0,0.0,1
+642547ae341ecc8e.jpg,CV reread,real,Fake Money,0.2759527266025543,unclear,,False,0,0.0,1
+a279459d9142b8d3.png,Original,fake,Fake Money,0.07225251942873,different,CHILDREN BANK OF IND*,False,0,0.0,1
+a279459d9142b8d3.png,Crop only,fake,Fake Money,0.07225251942873,different,CHILDREN BANK OF IND A,False,1,0.0,2
+a279459d9142b8d3.png,Grouped crop,fake,Fake Money,0.07225251942873,different,CHILDREN BANK OF IND A,False,1,0.0,2
+a279459d9142b8d3.png,CV reread,fake,Fake Money,0.07225251942873,different,CHILDREN BANK OF IND A,False,1,0.0,2
+ca22479ba7fa7e73.jpg,Original,real,Real Money,0.8998525142669678,match,RESERVE BANK OF INDIA,False,0,0.0,1
+ca22479ba7fa7e73.jpg,Crop only,real,Real Money,0.8998525142669678,match,RESERVE BANK OF INDIA,False,1,0.0,2
+ca22479ba7fa7e73.jpg,Grouped crop,real,Real Money,0.8998525142669678,match,RESERVE BANK OF INDIA,False,1,0.0,2
+ca22479ba7fa7e73.jpg,CV reread,real,Real Money,0.8998525142669678,match,RESERVE BANK OF INDIA,False,1,0.0,2

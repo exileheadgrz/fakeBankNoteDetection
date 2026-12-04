@@ -1,0 +1,15 @@
+{
+  "selection": "One success and one failure selected after examining ten difficult archive images. Not a held-out evaluation.",
+  "records": [
+    {
+      "file": "success_10.jpg",
+      "archive_source": "real/10/IMG_1666261436356.jpg",
+      "sha256": "037b4ff538d65da35b538b88d945f837909bb964b82ef5121dc941fe0dc22e5e"
+    },
+    {
+      "file": "failure_2000.png",
+      "archive_source": "fake/2000/Screenshot 2025-10-15 104543.png",
+      "sha256": "1a0f7512038309ab02228e3503487bb7da86efc192e9ba76975d656bf5b101de"
+    }
+  ]
+}

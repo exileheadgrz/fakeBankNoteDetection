@@ -1,0 +1,5 @@
+Method,Missed fakes flagged,Real-labelled alerts,Unclear / 48,Total OCR calls,Fakes in first 5
+Original,2,2,22,48,2
+Crop only,2,1,24,76,2
+Grouped crop,2,1,24,76,2
+CV reread,2,1,24,76,2

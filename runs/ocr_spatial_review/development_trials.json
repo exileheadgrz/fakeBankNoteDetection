@@ -1,0 +1,313 @@
+{
+  "reason": "Record unsuccessful development choices; not final-method results.",
+  "unrestricted_grouping_summary": [
+    {
+      "Method": "Original",
+      "Images": 48,
+      "Match": 8,
+      "Different": 18,
+      "Unclear": 22,
+      "Missed fakes flagged": 2,
+      "Real-labelled alerts": 2,
+      "Fakes in first 5": 2,
+      "Real in first 5": 3,
+      "Total OCR calls": 48
+    },
+    {
+      "Method": "Crop only",
+      "Images": 48,
+      "Match": 8,
+      "Different": 16,
+      "Unclear": 24,
+      "Missed fakes flagged": 2,
+      "Real-labelled alerts": 1,
+      "Fakes in first 5": 2,
+      "Real in first 5": 3,
+      "Total OCR calls": 76
+    },
+    {
+      "Method": "Grouped crop",
+      "Images": 48,
+      "Match": 7,
+      "Different": 17,
+      "Unclear": 24,
+      "Missed fakes flagged": 2,
+      "Real-labelled alerts": 2,
+      "Fakes in first 5": 2,
+      "Real in first 5": 3,
+      "Total OCR calls": 76
+    },
+    {
+      "Method": "Grouped and deskewed",
+      "Images": 48,
+      "Match": 8,
+      "Different": 16,
+      "Unclear": 24,
+      "Missed fakes flagged": 2,
+      "Real-labelled alerts": 1,
+      "Fakes in first 5": 2,
+      "Real in first 5": 3,
+      "Total OCR calls": 76
+    },
+    {
+      "Method": "CV reread",
+      "Images": 48,
+      "Match": 1,
+      "Different": 17,
+      "Unclear": 30,
+      "Missed fakes flagged": 2,
+      "Real-labelled alerts": 2,
+      "Fakes in first 5": 2,
+      "Real in first 5": 3,
+      "Total OCR calls": 76
+    }
+  ],
+  "row_joining_summary": [
+    {
+      "Method": "Original",
+      "Images": 48,
+      "Match": 8,
+      "Different": 18,
+      "Unclear": 22,
+      "Missed fakes flagged": 2,
+      "Real-labelled alerts": 2,
+      "Fakes in first 5": 2,
+      "Real in first 5": 3,
+      "Total OCR calls": 48
+    },
+    {
+      "Method": "Crop only",
+      "Images": 48,
+      "Match": 8,
+      "Different": 16,
+      "Unclear": 24,
+      "Missed fakes flagged": 2,
+      "Real-labelled alerts": 1,
+      "Fakes in first 5": 2,
+      "Real in first 5": 3,
+      "Total OCR calls": 76
+    },
+    {
+      "Method": "Grouped crop",
+      "Images": 48,
+      "Match": 8,
+      "Different": 16,
+      "Unclear": 24,
+      "Missed fakes flagged": 2,
+      "Real-labelled alerts": 1,
+      "Fakes in first 5": 2,
+      "Real in first 5": 3,
+      "Total OCR calls": 76
+    },
+    {
+      "Method": "Grouped and deskewed",
+      "Images": 48,
+      "Match": 8,
+      "Different": 16,
+      "Unclear": 24,
+      "Missed fakes flagged": 2,
+      "Real-labelled alerts": 1,
+      "Fakes in first 5": 2,
+      "Real in first 5": 3,
+      "Total OCR calls": 76
+    },
+    {
+      "Method": "CV reread",
+      "Images": 48,
+      "Match": 6,
+      "Different": 16,
+      "Unclear": 26,
+      "Missed fakes flagged": 2,
+      "Real-labelled alerts": 1,
+      "Fakes in first 5": 2,
+      "Real in first 5": 3,
+      "Total OCR calls": 76
+    }
+  ],
+  "contrast_probes": {
+    "gpt_image_0028": {
+      "Gray": [
+        [
+          "CHILD",
+          1.0,
+          [
+            76.00000101666666,
+            265.9999998833333,
+            198.00000101666666,
+            299.9999998833333
+          ]
+        ],
+        [
+          "EN BANK OF IND",
+          1.0,
+          [
+            214.00000236666665,
+            266.0000003333333,
+            518.0000023666666,
+            306.00000033333333
+          ]
+        ],
+        [
+          "t wm dl",
+          0.30000001192092896,
+          [
+            268.0000007,
+            399.9999999125,
+            380.0000007,
+            429.9999999125
+          ]
+        ]
+      ],
+      "CLAHE": [
+        [
+          "CHILD",
+          1.0,
+          [
+            75.77700499323547,
+            263.28359402794985,
+            196.22299650934875,
+            302.7164057650104
+          ]
+        ],
+        [
+          "EN BANK OF INDI",
+          1.0,
+          [
+            213.99999862222228,
+            263.9999997777778,
+            525.9999986222222,
+            303.9999997777778
+          ]
+        ],
+        [
+          "teme",
+          0.5,
+          [
+            267.8186521887738,
+            399.26969346243254,
+            378.1813459753949,
+            428.7303067131649
+          ]
+        ]
+      ],
+      "Otsu": [
+        [
+          "CHILD",
+          1.0,
+          [
+            79.99999947272727,
+            252.00000012727267,
+            195.99999947272727,
+            308.0000001272727
+          ]
+        ]
+      ]
+    },
+    "folded_500": {
+      "Gray": [
+        [
+          "SERVE BANK OF INDIA",
+          1.0,
+          [
+            74.73603237658585,
+            29.232003503282257,
+            450.4480074742421,
+            141.27999239488383
+          ]
+        ],
+        [
+          "CORDEES 7400",
+          1.0,
+          [
+            485.99999875555557,
+            85.9999999,
+            709.9999987555556,
+            139.9999999
+          ]
+        ]
+      ],
+      "CLAHE": [
+        [
+          "SERVE BANK OF INDIA",
+          1.0,
+          [
+            73.36514653641467,
+            35.423856976702126,
+            450.8733862825084,
+            140.44770646400679
+          ]
+        ],
+        [
+          "SOBEES",
+          0.5,
+          [
+            491.9999991999999,
+            91.99999961666667,
+            595.9999991999999,
+            137.99999961666668
+          ]
+        ],
+        [
+          "7400",
+          1.0,
+          [
+            600.0000004,
+            87.999999675,
+            712.0000004,
+            139.999999675
+          ]
+        ]
+      ],
+      "Otsu": []
+    },
+    "real_2000": {
+      "Gray": [
+        [
+          "RESERVE BANK OF",
+          1.0,
+          [
+            7.9999994400000105,
+            3.999999780000003,
+            107.99999944000001,
+            25.999999780000003
+          ]
+        ]
+      ],
+      "CLAHE": [
+        [
+          "RESCRE BARK OF",
+          1.0,
+          [
+            7.999999150000015,
+            2.00000013333333,
+            109.99999915000001,
+            26.00000013333333
+          ]
+        ]
+      ],
+      "Otsu": [
+        [
+          "\u042f\u0415\u042f",
+          0.30000001192092896,
+          [
+            10.000000299999993,
+            7.999999850000002,
+            34.000000299999996,
+            23.999999850000002
+          ]
+        ],
+        [
+          "10-1",
+          0.30000001192092896,
+          [
+            84.0000001,
+            6.000000233333324,
+            110.0000001,
+            20.000000233333324
+          ]
+        ]
+      ]
+    }
+  },
+  "decision": "Exclude text concatenation, CLAHE and Otsu from final method. Restrict neighboring boxes to row extensions. Raw OCR text is unchanged."
+}

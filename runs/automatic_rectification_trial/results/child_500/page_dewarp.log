@@ -1,0 +1,11 @@
+Loaded original.png at size='960x1280' --> resized='480x640'
+  detecting lines because only 1 text spans
+  got 1 spans with 2 points.
+  initial objective is 6.643187957037699e-15
+  optimizing 11 parameters...
+  optimization (Powell) took 0.01s, 951 evals
+  final objective is 0.000000
+  got page dims 1.3681761777807682 x 1.9838562870974494
+  output will be 896x1280
+  wrote /private/tmp/banknote_doctr_trial/results/child_500/page_dewarp/original_params.json
+OUTPUT: /private/tmp/banknote_doctr_trial/results/child_500/page_dewarp/original_thresh.png

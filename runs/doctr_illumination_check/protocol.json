@@ -1,0 +1,23 @@
+{
+  "source": "https://github.com/fh2019ustc/DocTr",
+  "source_commit": "044648919b6b28f2cb1b288db6d8fd97749db537",
+  "checkpoint_source": "https://huggingface.co/spaces/HaoFeng2019/DocTr/resolve/main/model_pretrained/illtr.pth",
+  "checkpoint_sha256": "b74ebfc55f529784a634c83b0d2efdb44bdba1846a5f57b7b4f576f95a215c93",
+  "module": "IllTr only, no GeoTr; application to the six existing Section 10.10 examples",
+  "input": "Original resolution; no manual crop, no orientation correction or enlargement",
+  "channel_modes": {
+    "RGB": "RGB input consistent with the inactive IllTr branch of the author HF app; primary illumination-only adaptation",
+    "CLI_BGR": "BGR input and RGB output saving, matching the author command-line entrypoint"
+  },
+  "compatibility": "torch.nn.init.trunc_normal_ instead of timm reexport; CPU instead of CUDA; no_grad/inference_mode; OpenCV saves instead of PIL",
+  "patches": "Official 128x128 extraction, overlap and composition, including the first white row",
+  "ocr": "Unchanged notebook Apple Vision OCR with en-US; unchanged issuer rule and separate line parser",
+  "torch": "2.14.0",
+  "device": "cpu",
+  "threads": 2,
+  "note": "Exploratory examples already used in development, not an independent benchmark",
+  "controls": "Unchanged pixels saved as PNG; 2x bicubic; gray-world plus CLAHE; IllTr then 2x bicubic. Same full-image OCR.",
+  "geometry_note": "This isolates illumination for Section 10.10. It does not evaluate the complete GeoTr + IllTr pipeline.",
+  "notebook_changed": false,
+  "date": "2026-12-03"
+}

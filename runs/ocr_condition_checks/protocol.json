@@ -1,0 +1,33 @@
+{
+  "selection": "The six existing Section 10.6 originals, all processed; no new search for successes.",
+  "ocr": "Unchanged English Apple Vision accurate, no spelling hints or transcript corrections.",
+  "photometric": [
+    "Original",
+    "Bicubic 2x",
+    "Rotate 180",
+    "White balance",
+    "CLAHE",
+    "WB and CLAHE",
+    "Rotated WB and CLAHE"
+  ],
+  "white_balance": "gray-world: scale each channel by mean of channel means / its mean",
+  "clahe": {
+    "channel": "LAB L",
+    "clipLimit": 2,
+    "tileGridSize": [
+      8,
+      8
+    ]
+  },
+  "geometry": "Largest BANK quadrilateral with confidence >=0.5; projective warp to text height 64, horizontal margin 35% each side, vertical margin 32 pixels. Compare axis-aligned same-size crop; no manual coordinates.",
+  "limitations": "Exploratory selected examples. No spelling correction or inpainting. Complete recognition is checked visually; issuer match is not authentication.",
+  "notebook_methods": [
+    "Original",
+    "Bicubic 2x",
+    "White balance",
+    "CLAHE",
+    "WB and CLAHE"
+  ],
+  "rotation_note": "180-degree variants are retained as development probes in results.json but are not used in the displayed notebook pipeline.",
+  "geometry_note": "Geometry outputs were tested where a BANK anchor was detected. The notebook displays character_confusion.png and tilted.jpg as complete/incomplete rereadings; ordinary same-size crop is the control."
+}

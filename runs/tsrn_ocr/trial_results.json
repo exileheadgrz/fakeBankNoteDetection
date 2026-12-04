@@ -1,0 +1,233 @@
+[
+  {
+    "case": "small_blurred",
+    "file": "runs/ocr_reading_examples/small_blurred.png",
+    "proposal": {
+      "reason": "No BANK-containing line detected at original or 4x scale."
+    },
+    "variants": {}
+  },
+  {
+    "case": "character_confusion",
+    "file": "runs/ocr_reading_examples/character_confusion.png",
+    "proposal": {
+      "box": [
+        332,
+        81,
+        507,
+        148
+      ],
+      "detection_scale": 1,
+      "proposal_text": "CHILOREN BANK OF INDIA"
+    },
+    "variants": {
+      "Crop only": {
+        "image": "character_confusion_crop_only.png",
+        "lines": [
+          [
+            "CHILOREN BANK OF INDIA",
+            1.0,
+            [
+              7.749306179414245,
+              8.767701052350915,
+              168.21051304905978,
+              59.315359523851086
+            ]
+          ],
+          [
+            "SUARNETAEO BT CHACNEN BANK",
+            0.5,
+            [
+              30.21682916154993,
+              29.877912554876737,
+              140.89293461746865,
+              62.28697550142071
+            ]
+          ]
+        ]
+      },
+      "Bicubic": {
+        "image": "character_confusion_bicubic.png",
+        "lines": [
+          [
+            "CHILOREN",
+            1.0,
+            [
+              33.12974514246747,
+              12.307152385480947,
+              222.7754818368034,
+              47.588108653791494
+            ]
+          ],
+          [
+            "BANK DEINDIA",
+            1.0,
+            [
+              208.40093720855265,
+              18.36569608960219,
+              485.2385531753495,
+              68.1832658222682
+            ]
+          ]
+        ]
+      },
+      "TSRN": {
+        "image": "character_confusion_tsrn.png",
+        "lines": [
+          [
+            "CHILD",
+            0.5,
+            [
+              26.035505081849493,
+              7.803550520338845,
+              161.17396333380262,
+              47.65917185822947
+            ]
+          ],
+          [
+            "BANK CE INDIA",
+            1.0,
+            [
+              220.59859583335538,
+              20.165421780331428,
+              478.86443445640225,
+              63.60727053521424
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "case": "100_case",
+    "file": "classification_images/test/fake money/100_4b6f91bfcd036823.png",
+    "proposal": {
+      "box": [
+        206,
+        91,
+        788,
+        195
+      ],
+      "detection_scale": 1,
+      "proposal_text": "CHILDREN BANK OF INDIA"
+    },
+    "variants": {
+      "Crop only": {
+        "image": "100_case_crop_only.png",
+        "lines": [
+          [
+            "CHILDREN BANK OF INDIA",
+            1.0,
+            [
+              12.155646140570013,
+              11.828791352761684,
+              569.4708316874451,
+              90.19455215598433
+            ]
+          ]
+        ]
+      },
+      "Bicubic": {
+        "image": "100_case_bicubic.png",
+        "lines": [
+          [
+            "CHILDREN BANK OF INDIA",
+            1.0,
+            [
+              13.026935673248914,
+              6.516345042725256,
+              497.0619698529364,
+              57.62743284179752
+            ]
+          ]
+        ]
+      },
+      "TSRN": {
+        "image": "100_case_tsrn.png",
+        "lines": [
+          [
+            "CHILDREN BANK OF INDIA",
+            1.0,
+            [
+              13.014431468888347,
+              6.202063312859316,
+              500.9690518302165,
+              59.43504976305463
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "case": "merged_line",
+    "file": "runs/ocr_reading_examples/merged_line.jpg",
+    "proposal": {
+      "box": [
+        46,
+        300,
+        394,
+        359
+      ],
+      "detection_scale": 1,
+      "proposal_text": "$500 RESERVE BANK OF INDIA FIVE HUNDRED RUPEES"
+    },
+    "variants": {
+      "Crop only": {
+        "image": "merged_line_crop_only.png",
+        "lines": [
+          [
+            "·500",
+            1.0,
+            [
+              289.9609225979135,
+              9.726024035087228,
+              340.0390781154916,
+              27.64064243184626
+            ]
+          ],
+          [
+            "RESERVE BANK OF INDIA FIVE HUNDRED RUPEES",
+            1.0,
+            [
+              -0.5612782541331001,
+              16.412174602096552,
+              284.71768292750755,
+              45.86863723967996
+            ]
+          ]
+        ]
+      },
+      "Bicubic": {
+        "image": "merged_line_bicubic.png",
+        "lines": [
+          [
+            "·500 RESERVE BANK OF INDIA FIVE HUNDRES RUPEES",
+            1.0,
+            [
+              13.414361877676583,
+              7.38118315233487,
+              498.95580474877033,
+              55.651965623037995
+            ]
+          ]
+        ]
+      },
+      "TSRN": {
+        "image": "merged_line_tsrn.png",
+        "lines": [
+          [
+            "·500 RESERVESANK OF",
+            1.0,
+            [
+              271.0872705375027,
+              8.618453664196295,
+              494.68828372109647,
+              40.89276854456739
+            ]
+          ]
+        ]
+      }
+    }
+  }
+]

@@ -1,0 +1,2 @@
+# Additional dependency for optional DocRes generation; the notebook already uses torch, numpy and OpenCV.
+einops==0.8.2

@@ -1,0 +1,72 @@
+{
+  "selection": "10 targeted original images chosen before running these variants; selected using visible conditions and prior OCR failures, not random or blind.",
+  "cases": [
+    {
+      "id": "tiny_2000",
+      "condition": "small/blurred",
+      "source": "fake/2000/Screenshot 2025-10-15 104454.png",
+      "sha256": "a9284ef01204e0d43acbf64d6fcc3b72be34bc087cd2cefe1f54b09bba95065b"
+    },
+    {
+      "id": "tilted_500",
+      "condition": "tilted/split",
+      "source": "fake/500/IMG-20250717-WA0208.jpg",
+      "sha256": "c063cc0b1164968a0b015f746818dc2b4c23288606dd24f6d5632b8a5366207c"
+    },
+    {
+      "id": "remote_500",
+      "condition": "occluded",
+      "source": "fake/500/IMG-20250717-WA0216.jpg",
+      "sha256": "63a2a56bbe43ec6d3fe92f8e6f7c5e8e4cf2b57caa765933da93e756802d249d"
+    },
+    {
+      "id": "two_small_2000",
+      "condition": "small/blurred",
+      "source": "fake/2000/Screenshot 2025-10-12 105716.png",
+      "sha256": "d8c29b9fc3fa141d31f8ddaa7c45524cbff04310794aee412bf3b44a7b637db9"
+    },
+    {
+      "id": "small_50",
+      "condition": "small/blurred",
+      "source": "real/50/83.jpg",
+      "sha256": "d45a3aa5b6c491349a80df0d7742606d66941a490fb47dc2f8f3985e2e261e1a"
+    },
+    {
+      "id": "diagonal_500",
+      "condition": "tilted/split",
+      "source": "fake/500/IMG-20250717-WA0217.jpg",
+      "sha256": "3b04cc60fbf9dca405ca994d398e680bff885d93966059fb9883affa584f5f9b"
+    },
+    {
+      "id": "slanted_500",
+      "condition": "tilted/split",
+      "source": "fake/500/IMG-20250717-WA0229.jpg",
+      "sha256": "27b2e73054a439d04ee0da23ab7acb36b4aab763edffb6d69fa0cfd40d26f7cf"
+    },
+    {
+      "id": "angled_20",
+      "condition": "small/angled",
+      "source": "real/20/IMG_1667842438274.jpg",
+      "sha256": "8052ba3deed4389ed6bbf54efe39161fe6f8943041e89ce18345404526a03d9b"
+    },
+    {
+      "id": "folded_50",
+      "condition": "occluded by fold",
+      "source": "real/50/IMG_1667886740893.jpg",
+      "sha256": "01740c652739c4a418243638effb4a582f33827b5127ec0e9517e72d4dbd8f1e"
+    },
+    {
+      "id": "covered_50",
+      "condition": "occluded by paper",
+      "source": "real/50/IMG20220929125352.jpg",
+      "sha256": "55b992434cee5a6176af6c16a0030572a6b2bd34cfb8e78e0f53487e3c4355e3"
+    }
+  ],
+  "ocr": "Apple Vision accurate English via ocrmac; unchanged settings; no supplied expected names or spelling corrections.",
+  "variants": "original, full 2x, cardinal rotations, Canny contour note rectification (long side 1000), fixed unsharp, four overlapping 65%-size tiles enlarged 2x.",
+  "success": "Manually check full issuer against visible letters after collecting all readings; unreadable or hidden words cannot be counted as recovered.",
+  "ocr_calls": 106,
+  "result": "One additional selected image has a manually checked complete issuer: angled_20 at 180 and 270 degrees. Other nine remain incomplete or unreadable.",
+  "notebook": "Reruns the four-orientation check on all ten inputs (40 OCR evaluations). All 106 exploratory variant readings are retained in all_trials.json.",
+  "limitation": "Post-hoc selection from difficult archive images, including previously inspected examples. Neither a blind test nor a general OCR accuracy estimate. No change to the classifier or earlier review queues."
+}

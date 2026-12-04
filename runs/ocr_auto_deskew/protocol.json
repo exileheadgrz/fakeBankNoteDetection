@@ -1,0 +1,50 @@
+{
+  "scope": "Exploratory follow-up on three previously inspected tilted images; same settings on all three. No training or blinded evaluation.",
+  "retained_method": "Largest English OCR line with independent BANK token and confidence >= 0.5; angle from average top/bottom edges; full-image bicubic rotation, expanded canvas, replicated border; same OCR rereading.",
+  "selection": "One improvement after trying grouped crops, grayscale, Sauvola, Otsu, anchor-only crops, group crops, and full-image rotation. Full-image rotation was retained because it was sufficient on the same successful case.",
+  "source_research": "https://doi.org/10.1016/j.imavis.2013.07.002 ; preprocessing motivation only, not a reproduction of the full perspective-recovery algorithm.",
+  "binarization_source": "https://doi.org/10.1016/S0031-3203(99)00055-2",
+  "grouping_source": "https://www.mdpi.com/1999-5903/12/11/200#sec3dot4-futureinternet-12-00200 ; simplified box grouping, not full AT-text replication.",
+  "grouping_settings": {
+    "angle_difference_degrees": 20,
+    "perpendicular_distance_heights": 0.6,
+    "horizontal_gap_heights": 2,
+    "height_ratio": [
+      0.4,
+      1.8
+    ],
+    "output_group_height": 64,
+    "margin_heights": 0.5
+  },
+  "sauvola_settings": {
+    "windows": [
+      31,
+      51
+    ],
+    "k": [
+      0.2,
+      0.34
+    ],
+    "R": 128
+  },
+  "result": "Only diagonal_500 had a complete issuer after the retained procedure. Original tilted_500 and slanted_500 remained incomplete. No additional issuer alert.",
+  "inputs": [
+    {
+      "case": "tilted_500",
+      "path": "runs/ocr_ten_image_followup/images/tilted_500.jpg",
+      "sha256": "c063cc0b1164968a0b015f746818dc2b4c23288606dd24f6d5632b8a5366207c"
+    },
+    {
+      "case": "diagonal_500",
+      "path": "runs/ocr_ten_image_followup/images/diagonal_500.jpg",
+      "sha256": "3b04cc60fbf9dca405ca994d398e680bff885d93966059fb9883affa584f5f9b"
+    },
+    {
+      "case": "slanted_500",
+      "path": "runs/ocr_ten_image_followup/images/slanted_500.jpg",
+      "sha256": "27b2e73054a439d04ee0da23ab7acb36b4aab763edffb6d69fa0cfd40d26f7cf"
+    }
+  ],
+  "trials_file": "trials.json",
+  "trial_images": "Trial records retain raw OCR lines and hashes. The notebook regenerates the retained variants from the existing input files."
+}

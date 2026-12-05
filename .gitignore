@@ -1,5 +1,1 @@
-# Optional DocRes weights and regenerated comparison images.
-/runs/docres_auto_text_trial/docres.pkl
-/runs/docres_auto_text_trial/mbd.pkl
-/runs/docres_archive_example/rerun/
 __pycache__/

@@ -7,7 +7,7 @@ This computer vision project compares four models that classify images as real b
 From the repository root, run the following commands in a Python virtual environment. Section 11 uses Apple Vision for OCR and requires macOS.
 
 ```bash
-python -m pip install jupyterlab torch torchvision numpy pandas matplotlib -r requirements-models.txt -r requirements-cam.txt
+python -m pip install jupyterlab torch torchvision numpy pandas matplotlib -r requirements.txt
 python -m jupyterlab moneyDetectionFlassfier.ipynb
 ```
 
